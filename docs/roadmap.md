@@ -57,9 +57,19 @@ Each milestone ends with something usable. Dates are left out on purpose.
 
 **Done when** every recommendation shows a true reason and Home appears from cache within one second.
 
+## 6. Live sports
+
+- Jellyfin Live TV: channels and guide from your own tuner
+- Live playback: join at the live edge, pause, rewind within the buffer, Go Live
+- Match games to guide entries by teams, league and start time; ask when unsure
+- Play on game pages when a connected channel carries the game
+- Live scores, if the chosen data plan includes them
+
+**Done when** a followed team's game opens from the Sports tab, plays live, and survives a pause and a brief network drop.
+
 ## Later, if wanted
 
-iCloud sync, Trakt import, Plex, Jellyfin Live TV, downloads from Jellyfin, tvOS, widgets.
+iCloud sync, Trakt import, Plex, downloads from Jellyfin, tvOS, widgets.
 
 ## Main risks
 

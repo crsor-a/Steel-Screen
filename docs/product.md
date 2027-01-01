@@ -62,6 +62,6 @@ Loading (artwork placeholders, no spinners over content), empty (one sentence an
 - Bypassing DRM, logins, regional limits or anti-hotlinking checks
 - Downloads for offline viewing, in the first version
 - Multiple profiles, social features
-- Live TV and in-app live sports, in the first version
+- Live TV and in-app live sports until [milestone 6](roadmap.md#6-live-sports)
 - App Store distribution
 - tvOS, though nothing in the design should block it

@@ -2,7 +2,7 @@
 
 Sports shows what is on, the score, and where to watch. TMDB does not cover live events, so this section has its own data provider.
 
-Version one is schedules, scores and links out. It does not play live games.
+Version one is schedules, scores and links out. Live playback is planned for [milestone 6](roadmap.md#6-live-sports).
 
 ## Screen
 
@@ -49,6 +49,13 @@ Without live data, show start times and final results, and never present an old 
 
 Events use the provider's ID, such as `event:thesportsdb/12345`, and never share keys with TMDB titles. Followed teams and leagues sync. Events and scores are cache only. Games have no star ratings and do not affect recommendations.
 
-## Later
+## Live playback (milestone 6)
 
-Live playback could come from your own tuner through Jellyfin Live TV. That needs live-stream support in the player and is a separate decision.
+Live games play from channels you receive through your own tuner and Jellyfin Live TV. Otherwise, game pages link to the official broadcaster.
+
+Prepare for it now, without building it:
+
+- `PlaybackAsset` says whether it is on demand or live.
+- Live sessions do not use percentage progress, the 90% watched rule, Next Episode or Caption Repair auto-fix.
+- The timeline can represent a moving buffer with a live edge.
+- Hide scores also hides game length and any timeline clue about overtime.

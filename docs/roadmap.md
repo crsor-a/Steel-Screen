@@ -17,6 +17,7 @@ Each milestone ends with something usable. Dates are left out on purpose.
 - Home, search, browse, title and season pages
 - Watchlist, ratings, manual watched state
 - Where to watch, with attribution
+- Online Ratings
 - JSON export and import
 
 **Done when** it is a good movie tracker with no playback, including offline.

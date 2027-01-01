@@ -87,12 +87,13 @@ Each source that has the title gets a card: icon, name, its best version's specs
 - Sources without the title collapse into one line: "Not found in 2 sources". Unreachable ones say so, with Retry.
 - Cards appear in source order and never reshuffle while visible.
 
+### Online Ratings
+
+Aggregated and per-site scores with reviews. See [Online Ratings](ratings.md).
+
 ### About
 
-Side-scrolling dark cards:
-
-- **Story:** title, genres in small capitals, four lines and MORE
-- **Ratings:** TMDB score with its vote count, and your stars
+One dark card with the title, genres in small capitals, four lines of story and MORE.
 
 Apple also shows a Common Sense age rating. There is no source for it here, so it is left out.
 

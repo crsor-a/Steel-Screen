@@ -38,6 +38,8 @@ Times are UTC milliseconds. Positions and durations are integer milliseconds.
 | `source` | id, kind, name, icon, base_url, favorite, sort_order, enabled, settings | Yes, without secrets |
 | `source_item` | source_id, remote_id, media_key, updated_at | No |
 | `version_cache` | source_id, media_key, version_id, specs, verified, checked_at | No |
+| `site_score` | media_key, site, score, scale, count, fetched_at | No |
+| `review_cache` | media_key, site, review_id, payload, fetched_at | No |
 | `episode_mapping` | source_id, remote_id, media_key | Yes |
 | `caption_repair` | fingerprint, subtitle_id, transform, method, confidence | Yes |
 | `caption_file` | subtitle_id, provider, language, path, hash | No |

@@ -18,7 +18,7 @@ The Apple apps can only be built and run on a Mac. Server, web and Rust work run
 
 **This repository is public.** Never commit keys, tokens, server addresses, personal exports or signing files.
 
-- TMDB, OpenSubtitles, Watchmode and TheIntroDB keys are entered in the app and stored in Keychain.
+- TMDB, OpenSubtitles, Watchmode, TheIntroDB, MDBList, OMDb and Trakt keys are entered in the app and stored in Keychain.
 - The server reads keys from its environment.
 - Local build settings such as the team ID go in `apps/apple/Local.xcconfig`, which must be ignored before it is created.
 

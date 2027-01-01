@@ -27,6 +27,10 @@ Checked 1 January 2027. Recheck terms and limits before building each integratio
 | alass | GPL-3.0; handles offsets, splits and frame rates | Source |
 | ffsubsync | MIT; global offset and frame rate | Source |
 | PocketBase | SQLite, sign-in, realtime; before 1.0; official JavaScript and Dart clients, no Swift | Source |
+| MDBList | Scores from IMDb, Rotten Tomatoes, Metacritic, Letterboxd and Trakt; free tier reported as 1,000 requests a day | Search |
+| OMDb | IMDb, Rotten Tomatoes and Metacritic scores; 1,000 free requests a day | Search |
+| Trakt | Comments endpoint for movies and shows, sortable by likes or date | Search |
+| Letterboxd | API access excludes personal projects | Search |
 | TheSportsDB | Free tier about 30 requests a minute, non-commercial; live scores paid; price reports conflict | Search |
 | SwiftUI | iPhone tab bars move tabs past the limit into More | Search |
 | CloudKit JS | Session lasts 30 minutes, or two weeks if kept signed in | Search |
@@ -44,7 +48,9 @@ Jellyfin details were read from its development branch. Check them against the v
 6. Does AetherEngine handle the [media matrix](testing.md#media-matrix) reliably on real devices?
 7. How do Watchmode's free web links behave when opened on iOS?
 8. Which leagues, broadcaster details and limits does TheSportsDB's free tier include?
-9. Does the iPhone system tab bar show all six sections when Search has its dedicated role?
+9. Does MDBList accept TMDB IDs, return rating counts, and permit this use?
+10. Which rating and spoiler fields do TMDB reviews and Trakt comments include?
+11. Does the iPhone system tab bar show all six sections when Search has its dedicated role?
 
 ## Links
 

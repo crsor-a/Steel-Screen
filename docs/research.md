@@ -26,7 +26,6 @@ Checked 1 January 2027. Recheck terms and limits before building each integratio
 | MPVKit | Calls itself suitable only for learning | Source |
 | alass | GPL-3.0; handles offsets, splits and frame rates | Source |
 | ffsubsync | MIT; global offset and frame rate | Source |
-| PocketBase | SQLite, sign-in, realtime; before 1.0; official JavaScript and Dart clients, no Swift | Source |
 | MDBList | Scores from IMDb, Rotten Tomatoes, Metacritic, Letterboxd and Trakt; free tier reported as 1,000 requests a day | Search |
 | OMDb | IMDb, Rotten Tomatoes and Metacritic scores; 1,000 free requests a day | Search |
 | Trakt | Comments endpoint for movies and shows, sortable by likes or date | Search |
@@ -61,5 +60,4 @@ Jellyfin details were read from its development branch. Check them against the v
 - OpenSubtitles: [about the API](https://opensubtitles.tawk.help/article/about-the-api)
 - Playback: [AetherEngine](https://github.com/superuser404notfound/AetherEngine), [KSPlayer](https://github.com/kingslay/KSPlayer), [MPVKit](https://github.com/mpvkit/MPVKit)
 - Alignment: [alass](https://github.com/kaegi/alass), [ffsubsync](https://github.com/smacke/ffsubsync)
-- Server: [PocketBase](https://pocketbase.io/docs)
 - Apple: [membership comparison](https://developer.apple.com/support/compare-memberships/), [CloudKit JS sign-in](https://developer.apple.com/documentation/cloudkitjs/cloudkit.container/setupauth)

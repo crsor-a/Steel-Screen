@@ -31,7 +31,7 @@ apps/
 packages/
   SteelKit/         Swift package, one target per module
   captions-core/    Rust: alignment, C ABI for Swift, WASM for web
-server/             Go server built on PocketBase
+server/             Go server with SQLite
 spec/               Shared JSON Schemas, design tokens, test fixtures
 docs/
 ```
@@ -40,14 +40,15 @@ docs/
 
 | Module | Owns | May depend on |
 |---|---|---|
-| `SteelModel` | Value types, IDs, operations | nothing |
+| `SteelModel` | Value types, IDs, registers, merge | nothing |
 | `SteelStore` | SQLite, migrations, queries | Model |
 | `SteelCatalog` | TMDB client, row building, caching | Model, Store |
-| `SteelSources` | Adapters, URL detection, source ranking | Model, Store |
+| `SteelSources` | Source adapters, resolver, leases, progress outbox | Model, Store, Connect |
 | `SteelPlayer` | Engine interface, session, progress, segments | Model, Store, Sources |
-| `SteelCaptions` | Providers, parsing, Caption Repair | Model, Store |
+| `SteelCaptions` | Providers, parsing, Caption Repair | Model, Store, Connect |
 | `SteelTaste` | Profile and ranking | Model, Store |
-| `SteelSync` | Operation exchange, merge, encryption | Model, Store |
+| `SteelConnect` | Provider registry, connections, credential vault, guarded HTTP | Model, Store |
+| `SteelSync` | Account link, exchange, encryption | Model, Store |
 | `SteelUI` | Tokens and shared components | Model |
 
 Platform targets hold navigation and window code only.
@@ -57,16 +58,10 @@ Platform targets hold navigation and window code only.
 Illustrative signatures; names may shift during implementation.
 
 ```swift
-protocol MediaSource: Sendable {
-    var id: SourceID { get }
-    var capabilities: SourceCapabilities { get }
-
+protocol SourceConnector: Sendable {
     func test() async throws -> SourceHealth
     func find(_ item: MediaRef) async throws -> [PlayableVersion]
-    func inspect(_ version: PlayableVersion) async throws -> VersionSpecs
     func open(_ version: PlayableVersion, at position: Duration) async throws -> PlaybackAsset
-    func segments(for version: PlayableVersion) async throws -> [Segment]
-    func report(_ event: PlaybackEvent) async throws
 }
 
 protocol PlaybackEngine: AnyObject {
@@ -77,19 +72,11 @@ protocol PlaybackEngine: AnyObject {
     func seek(to position: Duration) async
     func select(audio: TrackID?, subtitle: TrackID?) async
 }
-
-protocol SubtitleProvider: Sendable {
-    func search(_ query: SubtitleQuery) async throws -> [SubtitleCandidate]
-    func download(_ candidate: SubtitleCandidate) async throws -> SubtitleFile
-}
-
-protocol SyncProvider: Sendable {
-    func push(_ operations: [Operation]) async throws
-    func pull(after cursor: SyncCursor?) async throws -> SyncPage
-}
 ```
 
-Adapters declare capabilities such as `progressWrite`, `segments`, `subtitles` and `transcoding`. The UI hides what a source cannot do and never branches on source type.
+Optional source abilities, subtitle providers and account providers each have their own protocols in [Framework](framework.md).
+
+The UI hides what a source cannot do and never branches on source type.
 
 ## Concurrency
 

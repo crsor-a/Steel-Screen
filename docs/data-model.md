@@ -50,7 +50,9 @@ Times are UTC milliseconds. Positions and durations are integer milliseconds.
 | `feedback` | media_key, kind (`not_interested`, `more_like_this`) | Yes |
 | `followed_sport` | provider, kind (team or league), remote_id | Yes |
 | `preference` | name, value | Yes |
-| `operation` | see below | Transport |
+| `register` | see below | Transport |
+| `progress_outbox` | connection_id, session_id, event, position, attempts | No |
+| `subtitle_quota` | connection_id, remaining, resets_at | No |
 
 Derived tables can be deleted and rebuilt at any time.
 
@@ -69,26 +71,26 @@ Derived tables can be deleted and rebuilt at any time.
 
 A new session on a watched title increments `play_count` only when it completes. Shows derive their state from aired episodes; season 0 is ignored.
 
-## Operations
+## Registers
 
-Every synced change is an append-only operation, written in the same transaction as the change.
+Every synced value is a register: one field of one thing, with the time it was set. Synced tables above are readable views of registers, updated in the same transaction.
 
 ```json
 {
-  "id": "01JGM3T6P5X8Q2R7V9W4Y1Z0AB",
-  "device": "mac-7f2c",
-  "clock": { "time": 1798761600000, "counter": 3 },
   "entity": "rating",
   "key": "movie:603",
-  "action": "set",
-  "value": { "stars": 5 }
+  "field": "stars",
+  "value": 5,
+  "time": 1798761600000,
+  "counter": 0,
+  "device": "mac-7f2c"
 }
 ```
 
-`id` is a ULID. `clock` is a hybrid logical clock. Merge rules are in [Sync](sync.md#merge-rules).
+Locally, each also has a `dirty` mark until it is uploaded. `time` and `counter` form a hybrid logical clock. The newest wins; see [Framework](framework.md#everything-synced-is-a-register).
 
 ## Retention
 
 - TMDB content refreshes well inside its six-month cache limit; see [Catalog](catalog.md#caching).
-- Progress updates within a session are compacted to the latest one.
+- A session's progress is one register, so updates replace each other.
 - Settings → Data exports everything except secrets and TMDB content as JSON.

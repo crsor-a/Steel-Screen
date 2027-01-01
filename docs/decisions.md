@@ -12,7 +12,7 @@ The interface reads only local state. **Why:** speed, offline use and no depende
 **Why:** the app must feel native, and the web should not imitate it. **Cost:** some rules are written twice and held together by shared fixtures.
 
 ## 4. SQLite rather than SwiftData
-**Why:** explicit migrations, queries and transactions shared with the operation log. GRDB is the intended library.
+**Why:** explicit migrations, queries and transactions shared with synced registers. GRDB is the intended library.
 
 ## 5. AetherEngine beside AVPlayer
 **Status:** provisional until the milestone 2 trial. **Why:** it covers iOS and macOS, handles MKV and complex subtitles, and leaves the interface to us. **Alternatives:** KSPlayer defaults to GPL, with several features in a paid edition. MPVKit describes itself as unsuitable for production. **Cost:** AetherEngine is young and requires a recent toolchain.
@@ -26,8 +26,8 @@ An earlier idea included Stremio-style add-ons; it was dropped. **Why:** Steel S
 ## 8. Self-hosted sync before iCloud
 **Why:** development uses a free Apple account, and the web app needs a server anyway. The provider interface leaves room for iCloud.
 
-## 9. Operation log rather than syncing rows
-**Why:** safe retries, offline changes and predictable merging. **Cost:** compaction and snapshots.
+## 9. Registers rather than an operation log
+Replaces an earlier log design. **Why:** one merge rule, safe repeats, offline changes, and no compaction or snapshots. **Cost:** intermediate values are not kept, which nothing needs.
 
 ## 10. Most recent position wins
 **Why:** choosing the furthest position breaks rewatching.
@@ -64,3 +64,6 @@ Replaces the earlier light theme. **Why:** artwork and video sit best on near-bl
 
 ## 21. Few settings
 **Why:** each setting is a decision handed to the user. Choose a good default first, and add a setting only when real preferences differ.
+
+## 22. Plain Go and SQLite rather than PocketBase
+**Why:** sync, device sign-in and the gateway are all custom here, so PocketBase would mostly add an unfinished dependency to work around. **Cost:** sign-in code is ours to write and test.

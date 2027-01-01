@@ -8,7 +8,7 @@ A source is a server you connect that can play something. Three kinds are planne
 | Emby | Yes | Direct or transcoded | Two-way | To confirm | Yes |
 | Custom API | If mapped | Direct HTTP or HLS | If mapped | If mapped | If mapped |
 
-Jellyfin is the reference implementation. Plex is deferred.
+Jellyfin is the reference implementation. Plex is deferred. The machinery behind every source is in [Framework](framework.md#part-2-sources).
 
 ## Adding a source
 

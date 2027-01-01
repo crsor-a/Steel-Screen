@@ -19,7 +19,7 @@ Supported text formats: SRT, WebVTT and ASS/SSA. Image formats such as PGS play 
 - Searches are cheap; downloads are scarce. Download only on selection or after an explicit repair request, and cache every file.
 - Match by file hash first, then by ID with season and episode, then by release name.
 
-Ranking: hash match, language, hearing-impaired preference, release similarity, human-made over machine-translated, then downloads and rating.
+Search, ranking, parsing and storage are designed in [Framework](framework.md#part-3-subtitles).
 
 ## Display
 

@@ -1,11 +1,12 @@
 # Roadmap
 
-Each milestone ends with something usable. Dates are left out on purpose.
+Each milestone ends with something usable. Dates are left out on purpose. The source, subtitle and account work is broken into steps in [Framework](framework.md#build-order).
 
 ## 0. Foundations
 
 - Xcode project, Swift package modules, CI, design tokens
-- Database, migrations and operation log
+- Database, migrations, registers and merge fixtures
+- Provider registry, connections, credential vault and guarded HTTP
 - Fixed bundle ID, secret handling and the GPL-3.0 license
 - App icon, logging and String Catalog
 
@@ -43,7 +44,7 @@ Each milestone ends with something usable. Dates are left out on purpose.
 
 ## 4. Sync and web
 
-- Server, device sign-in and operation exchange
+- Server, device pairing and change exchange
 - Optional encrypted secret sync
 - Web catalog, tracking and Jellyfin playback
 

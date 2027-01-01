@@ -23,8 +23,9 @@ The app ships with no sources. It plays media you have the right to access.
 |---|---|
 | [Product](docs/product.md) | Scope, screens, flows, non-goals |
 | [Architecture](docs/architecture.md) | Layers, modules, repository layout, core protocols |
-| [Data model](docs/data-model.md) | Identity, tables, operation log |
+| [Data model](docs/data-model.md) | Identity, tables, synced registers |
 | [Catalog](docs/catalog.md) | TMDB, home rows, caching, where to watch |
+| [Framework](docs/framework.md) | Source, subtitle and account engineering |
 | [Sources](docs/sources.md) | Jellyfin, Emby, custom APIs, import utility |
 | [Screens](docs/screens.md) | First launch, Movies, Shows, Search, Library, Settings |
 | [Title page](docs/title-page.md) | Movie and show page layout |

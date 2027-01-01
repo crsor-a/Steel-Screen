@@ -4,12 +4,12 @@ One small self-hosted program stores your data and serves the browser app.
 
 ## Server
 
-Built in Go using PocketBase as a library: SQLite storage, sign-in and live updates in one process. PocketBase has not reached 1.0, so pin its version and keep it behind internal interfaces.
+Plain Go with SQLite, in one process. Its storage, sign-in and packages are described in [Framework](framework.md#part-4-accounts).
 
 ### Responsibilities
 
 - Sign-in for a single owner; registration closes after setup
-- Store and exchange [sync operations](sync.md)
+- Store and exchange [synced changes](sync.md)
 - Hold service keys and make catalog, ratings, subtitle, segment and sports requests for the browser
 - Relay Jellyfin requests when the browser cannot connect directly
 - Serve the web app
@@ -20,13 +20,14 @@ It does not index, store, download or convert video. Jellyfin handles conversion
 
 | Method | Path | Purpose |
 |---|---|---|
+| `GET` | `/v1/info` | Server name, versions, generation and features |
 | `POST` | `/v1/setup` | Create the owner, once |
-| `POST` | `/v1/session` | Sign in |
+| `POST` / `DELETE` | `/v1/session` | Sign in or out |
+| `POST` | `/v1/pairings` | Create, claim or approve a pairing code |
 | `GET` / `DELETE` | `/v1/devices`, `/v1/devices/{id}` | List or revoke |
-| `POST` | `/v1/ops` | Push operations |
-| `GET` | `/v1/ops?after={seq}&limit=500` | Pull operations |
+| `POST` | `/v1/changes` | Push changes |
+| `GET` | `/v1/changes?after={cursor}&limit=500` | Pull changes |
 | `GET` | `/v1/events` | New-data signal |
-| `GET` | `/v1/snapshot` | Full state |
 | `GET` | `/v1/catalog/*` | Allowed TMDB requests |
 | `GET` | `/v1/ratings/{mediaKey}` | Online scores |
 | `GET` | `/v1/reviews/{mediaKey}?site=&page=` | Reviews from one or all sites |
@@ -37,6 +38,7 @@ It does not index, store, download or convert video. Jellyfin handles conversion
 | `GET` | `/v1/sports/*` | Allowed sports requests |
 | `GET` | `/v1/tint/{imageId}` | Tiny image and colors for [mica](design.md#mica) |
 | `GET` | `/v1/services` | Which integrations are set up, with remaining use; never the keys |
+| `POST` | `/v1/relay-tickets` | Exchange a Jellyfin token for a [ticket](framework.md#relay-tickets) |
 | `GET` / `POST` | `/v1/relay/{sourceId}/*` | Relay to a registered Jellyfin server |
 | `GET` | `/healthz` | Health |
 
@@ -71,7 +73,7 @@ Keep it private on a home network or a VPN such as Tailscale, with HTTPS. Withou
 
 TypeScript, React and Vite, installable as a PWA. It follows the [web design](design.md#web), not a copy of the Apple interface.
 
-- IndexedDB holds recent state and unsent operations, so short disconnections are safe.
+- IndexedDB holds recent state and unsent changes, so short disconnections are safe.
 - Shared JSON Schemas generate the TypeScript types.
 - The session is a secure, HTTP-only, same-site cookie. Service keys never reach the browser.
 

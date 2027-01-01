@@ -17,13 +17,15 @@ If iCloud is added later, note that web sign-in sessions last 30 minutes, or two
 
 ## Exchange
 
-1. A change and its [operation](data-model.md#operations) are written locally in one transaction.
-2. Push sends up to 200 pending operations. The server ignores IDs it already has.
-3. Pull requests everything after the last server sequence number.
-4. Merge applies them and updates derived tables.
+1. A change writes its [register](data-model.md#registers) locally and marks it dirty.
+2. Push sends dirty registers. Repeats are harmless.
+3. Pull requests everything changed after the last cursor.
+4. Merge applies newer values and updates derived tables.
 5. An open connection signals new data, which triggers a pull. Missing a signal is harmless.
 
 Sync at launch, on returning to the foreground, after changes (two-second delay), and every 15 minutes while active. Failures back off up to 15 minutes. iOS background execution is not guaranteed, so correctness never depends on it.
+
+The protocol, storage and sign-in design are in [Framework](framework.md#part-4-accounts).
 
 ## Merge rules
 
@@ -37,9 +39,9 @@ Sync at launch, on returning to the foreground, after changes (two-second delay)
 | Watched | Explicit marks and completions are ordered by clock; latest wins |
 | Play count | Number of distinct completed sessions |
 | Caption repair | Latest wins per fingerprint and subtitle |
-| Source deletion | Wins over older edits; credentials are removed too |
+| Source deletion | Final; credentials are removed too |
 
-Equal clocks fall back to device ID. Deletions keep a marker for 180 days. A device offline longer than that reloads a full snapshot, then reapplies its unsent changes.
+Equal clocks fall back to device ID. Deletion markers are kept permanently, since they are tiny, so a device can return after any length of time.
 
 Using the most recent position matters for rewatching: starting again must not jump to the end.
 

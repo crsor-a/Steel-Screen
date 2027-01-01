@@ -15,7 +15,7 @@ Each milestone ends with something usable. Dates are left out on purpose.
 - TMDB client and cache
 - Top navigation pill, iPhone tab bar and hero carousel
 - Home, search, browse, title and season pages
-- Watchlist, ratings, manual watched state
+- Watchlist, ratings, private notes, manual watched state
 - Where to watch, with attribution
 - Online Ratings
 - JSON export and import

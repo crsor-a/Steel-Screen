@@ -43,7 +43,7 @@ Steel Screen puts everything you watch in one quiet, native app. It is built for
 
 ### Finish and rate
 1. A movie or season finale offers five stars during the credits.
-2. Rating is always optional and editable from the title page.
+2. Rating is always optional and editable from Your Rating on the title page, where you can also write a private note.
 3. Finished titles leave the watchlist. This can be turned off.
 
 ### Fix captions

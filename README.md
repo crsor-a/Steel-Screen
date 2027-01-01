@@ -27,7 +27,7 @@ The app ships with no sources. It plays media you have the right to access.
 | [Catalog](docs/catalog.md) | TMDB, home rows, caching, where to watch |
 | [Sources](docs/sources.md) | Jellyfin, Emby, custom APIs, import utility |
 | [Title page](docs/title-page.md) | Movie and show page layout |
-| [Online Ratings](docs/ratings.md) | Scores and reviews from other sites |
+| [Ratings](docs/ratings.md) | Your stars and notes, online scores and reviews |
 | [Sports](docs/sports.md) | Schedules, scores, followed teams |
 | [Player](docs/player.md) | Engines, progress, skip markers, next episode |
 | [Captions](docs/captions.md) | Subtitle providers and Caption Repair |

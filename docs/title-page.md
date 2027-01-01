@@ -15,9 +15,8 @@ Portrait artwork fills most of the screen and runs behind the status bar. Near t
 3. **Metadata:** type, two genres, then the chosen source's icon. Tapping the icon opens the source menu
 4. **Main button**, solid white and wide
 5. **Second row:** a glass secondary button and a round `+`
-6. **Your rating:** five outlined stars, filled once set
-7. **Description:** two lines with MORE
-8. **Facts:** year, runtime, content rating, then quality badges
+6. **Description:** two lines with MORE
+7. **Facts:** year, runtime, content rating, then quality badges
 
 | Situation | Main button | Secondary button |
 |---|---|---|
@@ -87,9 +86,13 @@ Each source that has the title gets a card: icon, name, its best version's specs
 - Sources without the title collapse into one line: "Not found in 2 sources". Unreachable ones say so, with Retry.
 - Cards appear in source order and never reshuffle while visible.
 
+### Your Rating
+
+Your stars and a private note. See [Your Rating](ratings.md#your-rating).
+
 ### Online Ratings
 
-Aggregated and per-site scores with reviews. See [Online Ratings](ratings.md).
+Aggregated and per-site scores with reviews. See [Online Ratings](ratings.md#online-ratings).
 
 ### About
 

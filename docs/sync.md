@@ -31,6 +31,7 @@ Sync at launch, on returning to the foreground, after changes (two-second delay)
 |---|---|
 | Ratings, preferences, source fields | Latest clock wins, per field |
 | Watchlist, followed teams and leagues | Latest add or remove wins |
+| Notes | Latest save wins as a whole; the losing version is kept locally for 30 days |
 | Playback | Sessions merge by ID; latest update wins inside one |
 | Resume position | From the most recently updated session, **not** the furthest position |
 | Watched | Explicit marks and completions are ordered by clock; latest wins |
@@ -49,7 +50,7 @@ Using the most recent position matters for rewatching: starting again must not j
 - Optional **secret sync** encrypts tokens before upload. The key comes from a passphrase the server never receives, derived with Argon2id. Secrets use XChaCha20-Poly1305.
 - A forgotten passphrase cannot be recovered. Reset it and sign in to sources again.
 
-Watch history is readable by the server, which the web app depends on. The server is assumed to be yours.
+Watch history and notes are readable by the server, which the web app depends on. The server is assumed to be yours.
 
 ## Account actions
 

@@ -33,6 +33,8 @@ Times are UTC milliseconds. Positions and durations are integer milliseconds.
 | `external_id` | media_key, provider, value | No |
 | `watchlist_item` | media_key, added_at, removed_at | Yes |
 | `rating` | media_key, stars (1–5), rated_at | Yes |
+| `note` | media_key, title, body, created_at, updated_at, deleted_at | Yes |
+| `note_draft` | media_key, title, body, stars, updated_at | No |
 | `play_session` | id, media_key, source_id, version_id, started_at, updated_at, position, duration, state | Yes |
 | `watch_state` | media_key, status, play_count, last_watched_at | Derived |
 | `source` | id, kind, name, icon, base_url, favorite, sort_order, enabled, settings | Yes, without secrets |

@@ -13,6 +13,7 @@ Each milestone ends with something usable. Dates are left out on purpose.
 ## 1. Catalog and tracking
 
 - TMDB client and cache
+- Top navigation pill and hero carousel
 - Home, search, browse, title and season pages
 - Watchlist, ratings, manual watched state
 - Where to watch, with attribution

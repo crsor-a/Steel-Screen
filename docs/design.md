@@ -26,7 +26,7 @@ Tokens live in `spec/` and generate Swift and CSS.
 
 | Component | Behavior |
 |---|---|
-| Hero | Backdrop, title logo, one line of metadata, Play and `+`. Advances every 8 seconds; stops on interaction |
+| Hero | See [Hero carousel](#hero-carousel) |
 | Poster card | Artwork only; title on hover, focus or when artwork is missing |
 | Progress card | 16:9 still, thin progress line, "S2 E5 · 18 min left" |
 | Row | Title, optional reason, horizontal scrolling with edge peek |
@@ -35,11 +35,34 @@ Tokens live in `spec/` and generate Swift and CSS.
 | Source chip | Icon, name, quality, favorite mark |
 | Skip button | Lower trailing corner, above the timeline |
 
+## Hero carousel
+
+Reference: the home screen of Apple's Games app on Mac.
+
+- Full-bleed artwork from the very top of the window, behind the navigation, covering about two thirds of a Mac window's height.
+- Text sits lower leading: small eyebrow ("Trending this week"), large title or title logo, one line of description, then a wide glass button and `+`.
+- The bottom of the artwork fades into the page background, so Continue Watching follows with no hard edge.
+- Chevrons at both edges on Mac and iPad; swipe everywhere. Page dots sit centered near the bottom.
+- Advances every 8 seconds and stops on interaction.
+
+Two slide types:
+
+| Type | Artwork | Button |
+|---|---|---|
+| Title | One full-bleed backdrop | Play, or View when nothing can play it |
+| Collection | 3–4 tilted, overlapping glass-edged panels of different titles, growing toward the trailing side, over a glow sampled from their artwork | View |
+
+Use the tilted panels only for collections, at most two per carousel, so they stay special. They shift slightly with the pointer on Mac; Reduced Motion keeps them still. On iPhone, show fewer panels above centered text.
+
 ## Apple platforms
 
 Target iOS 26 and macOS 26 or later so the system supplies current materials.
 
-- **Mac and iPad:** `NavigationSplitView` with Home, Movies, Shows, Search, Watchlist, Library, then favorite sources.
+- **Mac and iPad:** no sidebar. One floating glass pill, centered at the top, holds Home, Movies, Shows, Watchlist, Library and a search icon. A round profile button at the top trailing corner opens Sources, Sync and Settings.
+- **No bar behind the pill.** Hide the toolbar background, its separator and the system scroll-edge shading. Artwork and scrolling content pass directly beneath. Only the pill, the profile button and the window buttons float above it.
+- Keep controls readable through their own glass. If bright artwork still hurts contrast, darken that artwork locally; never add a strip across the window.
+- Pages without a hero start their content below the pill, still with no bar. In narrow windows, the pill collapses to the current section and a menu.
+- Try the system top tab bar first. If it cannot lose its background on Mac, place a custom glass pill in the toolbar, with the same keyboard and VoiceOver behavior.
 - **iPhone:** tabs for Home, Search, Watchlist and Library. Sources and Settings open from Library.
 - Use standard toolbars, menus, sheets, context menus and SF Symbols.
 - Let the system draw glass and only on controls and navigation, never behind long text or on posters.

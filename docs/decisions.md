@@ -41,5 +41,8 @@ An earlier idea included Stremio-style add-ons; it was dropped. **Why:** Steel S
 ## 13. iOS 26 and macOS 26 minimum
 **Why:** one user with current devices; no compatibility layer for materials. Revisit if a device cannot update.
 
-## 14. Personal distribution
+## 14. Top navigation pill on Mac and iPad
+Replaces an earlier sidebar plan. **Why:** artwork gets the full window, following Apple's Games app, but without its dark strip behind the navigation. **Cost:** room for only a few sections, so sources move to the profile menu and Library. The web keeps its sidebar.
+
+## 15. Personal distribution
 **Why:** built and installed by its user. Nothing is designed around App Store review.

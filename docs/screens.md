@@ -1,6 +1,6 @@
 # Screens
 
-How each remaining screen behaves. [Layouts](layouts.md) shows how every screen looks. Home is in [Design](design.md#home-rows), and the others are [Title page](title-page.md), [Ratings](ratings.md), [Player](player.md#interface) and [Sports](sports.md).
+How each remaining screen behaves. [Layouts](layouts.md) shows how every screen looks. Home is in [Design](design.md#home-rows), and the others are [Title page](title-page.md), [Ratings](ratings.md) and [Player](player.md#interface).
 
 ## First launch
 
@@ -18,12 +18,12 @@ Then Home fades in, already filled. There is no tour and there are no tooltips. 
 The same layout as Home, limited to one type, so the app feels like one place.
 
 1. A shorter hero with three slides
-2. A single line of glass filter capsules: Genre, Year, Service, Rating, and In My Sources
+2. One filter button in the header, beside the profile circle. Its menu holds Genre, Year, Service, Rating, In My Sources and Clear
 3. Rows, until a filter is chosen:
    - **Movies:** Top 10, Picked for You, In Theaters, New on Your Services, Top Rated, Collections, then genres
    - **Shows:** Continue, New Episodes, Top 10, Picked for You, New on Your Services, Top Rated, Limited Series, then genres
 
-Choosing a filter replaces the hero and rows with a poster grid. Active filters stay visible as filled capsules, and Clear appears at the end. Sort sits in one menu: Popular, Newest, Top Rated, Best Match, A–Z.
+Choosing a filter replaces the hero and rows with a poster grid. The filter button fills while a filter is on, and the chosen values appear as one line of plain text under the title, such as "Crime, 1990s". Sort sits in the same menu: Popular, Newest, Top Rated, Best Match, A–Z.
 
 ## Full lists
 

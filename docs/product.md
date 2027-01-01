@@ -16,11 +16,10 @@ Steel Screen puts everything you watch in one quiet, native app. It is built for
 |---|---|
 | Home | Hero carousel and [rows](catalog.md#home-rows) |
 | Movies / Shows | Hero, filters and rows for one type; see [Screens](screens.md#movies-and-shows) |
-| Sports | Schedules, scores, followed teams and where to watch; see [Sports](sports.md) |
 | Search | Titles, people and your notes; see [Screens](screens.md#search) |
 | Library | Watchlist, Watching, Watched and Rated; see [Screens](screens.md#library) |
 | Title | Play, `+`, rating, episodes, trailers, related, cast, how to watch and details; see [Title page](title-page.md) |
-| Player | Slim glass control bar, fine scrubbing, episode panel, captions, source and quality; see [Player](player.md#interface) |
+| Player | Separate glass islands, a thick scrubber, fine scrubbing, episode panel, captions, source and quality; see [Player](player.md#interface) |
 | Sources | Opened from the profile circle; see [Screens](screens.md#sources) |
 | Settings | Full customization; see [Settings](settings.md) |
 | First launch | Four short steps; see [Screens](screens.md#first-launch) |
@@ -63,6 +62,6 @@ Loading (artwork placeholders, no spinners over content), empty (one sentence an
 - Bypassing DRM, logins, regional limits or anti-hotlinking checks
 - Downloads for offline viewing, in the first version
 - Multiple profiles, social features
-- Live TV and in-app live sports until [milestone 6](roadmap.md#6-live-sports)
+- Sports and live TV for now; see [milestone 6](roadmap.md#6-sports)
 - App Store distribution
 - tvOS, though nothing in the design should block it

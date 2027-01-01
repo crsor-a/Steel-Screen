@@ -44,8 +44,8 @@ Replaces an earlier log design. **Why:** one merge rule, safe repeats, offline c
 ## 14. Top navigation pill on Mac and iPad
 Replaces an earlier sidebar plan. **Why:** artwork gets the full window, following Apple's Games app, but without its dark strip behind the navigation. **Cost:** room for only a few sections, so sources move to the profile menu and Watchlist into Library. The web keeps its sidebar.
 
-## 15. Six sections, including Sports
-Home, Movies, Shows, Sports, Library and Search, in that order everywhere. **Why:** the owner's choice. **Cost:** sports needs a second data provider, and iPhone may need a custom tab bar.
+## 15. Five sections
+Home, Movies, Shows, Library and Search, in that order everywhere. Sports was planned as a sixth and set aside. **Why:** six icons crowded the bar, and five fit the system tab bar. **Cost:** sports would need another home if it returns.
 
 ## 16. Personal distribution
 **Why:** built and installed by its user. Nothing is designed around App Store review.
@@ -67,3 +67,9 @@ Replaces an earlier plan for few settings. **Why:** the owner wants the range ot
 
 ## 22. Plain Go and SQLite rather than PocketBase
 **Why:** sync, device sign-in and the gateway are all custom here, so PocketBase would mostly add an unfinished dependency to work around. **Cost:** sign-in code is ours to write and test.
+
+## 23. Menus instead of bubbles
+**Why:** rows of capsules for filters and rating sites looked busy. One menu is quieter and more native. **Cost:** one extra tap to change a choice.
+
+## 24. Separate player islands and a thick scrubber
+**Why:** playback and options are different jobs, and a plain white-on-gray bar reads at a glance. **Cost:** chapters are no longer shown on the bar.

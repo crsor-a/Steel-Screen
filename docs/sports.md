@@ -1,8 +1,10 @@
 # Sports
 
+> **Set aside for now.** Sports is not in the navigation, settings or early milestones. This plan is kept for later.
+
 Sports shows what is on, the score, and where to watch. TMDB does not cover live events, so this section has its own data provider.
 
-Version one is schedules, scores and links out. Live playback is planned for [milestone 6](roadmap.md#6-live-sports).
+Version one is schedules, scores and links out. Live playback is planned for [milestone 6](roadmap.md#6-sports).
 
 ## Screen
 
@@ -59,3 +61,22 @@ Prepare for it now, without building it:
 - Live sessions do not use percentage progress, the 90% watched rule, Next Episode or Caption Repair auto-fix.
 - The timeline can represent a moving buffer with a live edge.
 - Hide scores also hides game length and any timeline clue about overtime.
+
+## Layout
+
+```text
+┌───────────────────────┐
+│ Sports             (R)│
+│  badge   20–17  badge │  hero: blurred team colors
+│      Live · 4th 2:08  │
+│ Your Teams ›          │
+│ ┌──────────┐┌─────── │
+│ │ ◐ 20  ◑ 17│        │
+│ │ Live · NFL│        │
+│ └──────────┘└─────── │
+│ Today ›               │
+│ 7:30  ◐ Jets  ◑ Bills │  plain rows by league
+└───────────────────────┘
+```
+
+Badges sit on a dark card with a soft wash of both team colors. No photography is assumed. **Game page:** large badges and score, status, Where to Watch, Venue, then each team's next games. **League page:** day selector, schedule and standings. **Team page:** badge, Follow, next game, results.

@@ -15,6 +15,8 @@ What every screen looks like. Sizes are iPhone first at 393 pt wide, then the ch
 | Top clearance without a hero | Below the header | 96, below the pill |
 | Bottom clearance | 110, past the tab bar | 64 |
 
+Rendered mockups exist for Home, the title page, Movies, Search, Library, Settings, the player, Home on the web and the app icon. Where they differ from a sketch here, the mockup wins.
+
 ## Coverage
 
 | Screen | Visual source |
@@ -60,10 +62,10 @@ Steps share this frame: text and controls in the lower half, with Skip in the to
 
 ```text
 ┌───────────────────────┐
-│ Movies             (R)│
-│      hero, 55%        │
+│ Movies          ☰  (R)│  ☰ is the filter menu
+│                       │
+│      hero, 60%        │
 │      • ━ •            │
-│ (Genre)(Year)(Service)│  glass capsules, scroll sideways
 │                       │
 │ Top 10 Movies ›       │
 │ ▯1  ▯2  ▯3  ▯        │
@@ -72,7 +74,7 @@ Steps share this frame: text and controls in the lower half, with Skip in the to
 └───────────────────────┘
 ```
 
-Filter capsules stick beneath the header when they reach it. Genre opens a menu; Year opens decades first. With a filter on, the hero folds away in one motion and the grid rises. The active capsule becomes white with black text. On Mac, the capsules sit centered beneath the hero.
+The filter button opens a menu: Genre, Year, Service and Rating each show their current value and open a submenu, then In My Sources. With a filter on, the hero folds away in one motion, the grid rises, and the choice appears as plain text under the title. On Mac, the button sits beside the profile circle.
 
 ## Poster grid
 
@@ -181,7 +183,7 @@ No boxes around the fields: it should feel like a page. Mac sheet is 520 × 480.
 |---|---|
 | Opening | Backdrop dimmed behind the title logo; the brand's line of light runs across the scrubber |
 | Buffering | Same line on the scrubber. A small spinner replaces play only after one second |
-| Skip | White-on-glass capsule above the bar, trailing |
+| Skip | Glass capsule above the trailing island |
 | Next episode | 300 pt glass card: still, "S3, E10", title, a ring counting down around play, ✕ |
 | Still watching? | Video pauses and dims. One line and two buttons, lower leading: Keep Watching, Stop |
 | Finished | Backdrop returns with five stars, then Next, Related or Done |
@@ -189,25 +191,6 @@ No boxes around the fields: it should feel like a page. Mac sheet is 520 × 480.
 | Caption Repair | Strip above the bar: `− 0.5  − 0.05  +1.25 s  + 0.05  + 0.5   Tap to Sync   Auto-fix` |
 | Repair preview | Strip shows "Shift 2.3 s later" with Compare, Apply and Cancel |
 | Consensus | Side panel: each file on one line with a thin agreement bar; the active one marked |
-
-## Sports
-
-```text
-┌───────────────────────┐
-│ Sports             (R)│
-│  badge   20–17  badge │  hero: blurred team colors
-│      Live · 4th 2:08  │
-│ Your Teams ›          │
-│ ┌──────────┐┌─────── │
-│ │ ◐ 20  ◑ 17│        │
-│ │ Live · NFL│        │
-│ └──────────┘└─────── │
-│ Today ›               │
-│ 7:30  ◐ Jets  ◑ Bills │  plain rows by league
-└───────────────────────┘
-```
-
-Badges sit on a dark card with a soft wash of both team colors. No photography is assumed. **Game page:** large badges and score, status, Where to Watch, Venue, then each team's next games. **League page:** day selector, schedule and standings. **Team page:** badge, Follow, next game, results.
 
 ## Profile menu
 

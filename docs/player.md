@@ -13,21 +13,25 @@ If direct playback fails, try the other engine, then ask the source for a transc
 
 ## Interface
 
-Reference: QuickTime Player on current macOS and iOS. Video fills the window, and one slim Liquid Glass bar floats near the bottom. Nothing sits over the middle of the picture. The interface is custom and the same for both engines.
+Reference: QuickTime Player on current macOS and iOS. Video fills the window, and the controls float near the bottom as separate pieces. Nothing sits over the middle of the picture. The interface is custom and the same for both engines.
 
-### Control bar
+### Controls
 
 ```text
-↺  ▶  ↻    12:04 ━━━━━●──────────── −38:51    ▤  💬  •••
+( ↺  ▶  ↻ )  12:04 ██████░░░░░░░░░░░░ −38:51  ( ▤  💬  ••• )
 ```
+
+The two islands are separate Liquid Glass capsules of equal height, never joined into one bar.
+
+**The scrubber** is one thick rounded bar, as on Apple TV: played is solid white, the rest translucent gray. It has no knob, chapter gaps or other marks. It is 12 pt thick and grows to 20 pt while scrubbing, when both islands fade away.
 
 Every button in the player is an icon with no visible label.
 
 | Position | Contents |
 |---|---|
-| Leading | Back 10 seconds, play/pause, forward 10 seconds; small, equal height |
-| Center | Elapsed time, scrubber, remaining time. Tap remaining to show the end time |
-| Trailing | Episodes or More Like This, captions, `•••` |
+| Leading island | Back 10 seconds, play/pause, forward 10 seconds |
+| Between, with no glass behind it | Elapsed time, the scrubber, remaining time. Tap remaining to show the end time |
+| Trailing island | Volume on Mac, Episodes or More Like This, captions, `•••` |
 
 | Button | SF Symbol |
 |---|---|
@@ -46,11 +50,10 @@ Every button in the player is an icon with no visible label.
 - Icons share one weight and optical size, with touch targets of at least 44 pt.
 - Names still exist for VoiceOver and as tooltips when the pointer rests on a button.
 - Words remain where an icon would be unclear: Skip Intro, Next Episode, time, scrubbing speed, and items inside menus, which pair an icon with text.
-- iPhone landscape and wide windows use one line. In portrait and narrow windows, the scrubber takes its own line with the buttons beneath: playback leading, the rest trailing.
+- iPhone landscape and wide windows use one line. In portrait and narrow windows, the scrubber takes its own line with the two islands beneath, at either side.
 - Top corners hold separate glass buttons: Close leading; Picture in Picture and AirPlay trailing. Mac uses its normal window buttons, which hide with the controls.
 - Title and "S3, E9 · Episode name" appear in small text above the bar at the leading side.
-- Mac shows volume beside the playback buttons. iPhone uses its hardware buttons.
-- The scrubber marks segments and chapters with subtle gaps.
+- On Mac, the volume button opens a small slider above it. iPhone uses its hardware buttons.
 - Skip Intro and the Next Episode card float above the bar's trailing end.
 
 Controls fade after three seconds. They stay while paused, scrubbing, in an open panel, under the pointer or with VoiceOver on. Tap the picture to show or hide them. Double-tap either side to move 10 seconds.
@@ -98,7 +101,7 @@ Source extras play in the player and then offer to return to the movie. YouTube 
 
 ### Captions button
 
-Opens a small glass menu: Off, available tracks grouped by language, Search Online, Choose File, **Caption Repair** and Style. The button carries a small mark when a repair is active or the track looks wrong. Nudging and tap to sync run in a compact strip above the control bar, so the subtitles stay visible.
+Opens a small glass menu: Off, available tracks grouped by language, Search Online, Choose File, **Caption Repair** and Style. The button carries a small mark when a repair is active or the track looks wrong. Nudging and tap to sync run in a compact strip above the controls, so the subtitles stay visible.
 
 ### More button
 

@@ -121,7 +121,7 @@ Automatic shows subtitles when the audio is not in a language you prefer, plus f
 | Right-hand time | Remaining, total, end time | Remaining |
 | Lock rotation **D** | Automatic, landscape | Automatic |
 | Buttons **M** | Choose up to two extra beside captions: speed, audio, quality, sleep timer, Fit/Fill | None |
-| Chapter marks, preview images **M** | On, Off, each | On |
+| Preview images while scrubbing **M** | On, Off | On |
 | Confirm before closing **M** | On, Off | Off |
 | Haptics **D** | On, Off | On |
 | Keyboard shortcuts (Mac) **M** | Editable list | |
@@ -158,7 +158,6 @@ Automatic shows subtitles when the audio is not in a language you prefer, plus f
 | Sections | Show, hide, reorder | Designed order |
 | Hide spoilers | Stills, descriptions, titles, each | Off |
 | Blur spoiler reviews | On, Off | On |
-| Hide sports scores | On, Off | Off |
 | Online Ratings | Choose and order sites; default tab | Aggregate |
 | Background source checks | Always, Wi-Fi only, Off | Always |
 | Show technical badges | On, Off | On |
@@ -171,7 +170,7 @@ Automatic shows subtitles when the audio is not in a language you prefer, plus f
 
 - **Sources:** list, order, favorites, and each source's [own settings](sources.md#source-settings): addresses, automatic local switching, quality limit, progress reporting, watched-state sync direction, hidden libraries, refresh interval, subtitle burn-in, specs check, diagnostics.
 - **Services:** region, subscriptions, whether to show rent, buy and free offers.
-- **Connections:** TMDB, MDBList, OMDb, Trakt, OpenSubtitles, TheIntroDB, Watchmode, TheSportsDB. Each shows state, remaining use, Test, Replace Key and Remove. Skip-marker and subtitle contributions are off by default.
+- **Connections:** TMDB, MDBList, OMDb, Trakt, OpenSubtitles, TheIntroDB, Watchmode. Each shows state, remaining use, Test, Replace Key and Remove. Skip-marker and subtitle contributions are off by default.
 
 ## Account & Sync
 
@@ -181,7 +180,7 @@ Server address and status, last sync, Sync Now, devices, Add Device, what syncs 
 
 ## Notifications
 
-All off by default: new episode of a show you watch, watchlist title now available in a source or service, followed game starting, source needs sign-in. With quiet hours. These are local reminders, prepared while the app is open, so they can miss late changes.
+All off by default: new episode of a show you watch, watchlist title now available in a source or service, source needs sign-in. With quiet hours. These are local reminders, prepared while the app is open, so they can miss late changes.
 
 ## Storage & Data
 

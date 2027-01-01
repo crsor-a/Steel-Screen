@@ -42,14 +42,16 @@ Reference: Ratings & Reviews in the App Store.
 ### Layout
 
 1. **Heading:** "Online Ratings" with a chevron that opens the full page
-2. **Source selector:** a small scrolling row of capsules directly below the heading
+2. **Source menu:** a dropdown on the heading's line, at the trailing side
 3. **Score:** a very large number at the leading side; five partly filled stars and the rating count at the trailing side
 4. **Summary line**
 5. **Top Reviews:** side-scrolling dark cards with the next one peeking in
 
 #### Selector
 
-`Aggregate` comes first with a stacked-layers icon and is selected by default. Each site follows with its icon and name: IMDb, Rotten Tomatoes, Metacritic, Letterboxd, Trakt, TMDB. Show only sites with a score or review for this title. The selected capsule is filled. The selector scrolls in place and the section below cross-fades without changing the page position.
+The current choice appears as plain text with up and down chevrons, such as "Aggregate". Tapping it opens a system menu.
+
+`Aggregate` comes first and is selected by default. Each site follows with its icon and name: IMDb, Rotten Tomatoes, Metacritic, Letterboxd, Trakt, TMDB. Show only sites with a score or review for this title. The current choice has a check. The section below cross-fades without changing the page position.
 
 #### Aggregate
 

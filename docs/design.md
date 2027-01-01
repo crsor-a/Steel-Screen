@@ -38,6 +38,38 @@ Tokens live in `spec/` and generate Swift and CSS.
 | Source chip | Icon, name, quality, favorite mark |
 | Skip button | Lower trailing corner, above the timeline |
 
+## Choosing
+
+Choices use native menus, never rows of bubbles.
+
+- **One of several** (rating site, season, sort): the current value as plain text with up and down chevrons. It opens a system menu with a check beside the choice.
+- **Filters:** one filter button in the header that opens a menu with submenus.
+- **Two to four fixed views** (Library): the system segmented control.
+
+## Icons
+
+Every icon on Apple platforms is an SF Symbol, with no custom or third-party icons except source and service logos. Use the filled form in the tab bar and for the active state, the outline elsewhere. Confirm names in the SF Symbols app. Player icons are listed in [Player](player.md#controls).
+
+| Use | Symbol |
+|---|---|
+| Home | `house.fill` |
+| Movies | `film.fill` |
+| Shows | `tv.fill` |
+| Library | `rectangle.stack.fill` |
+| Search | `magnifyingglass` |
+| Filter | `line.3.horizontal.decrease` |
+| Menu value | `chevron.up.chevron.down` |
+| Open full list | `chevron.forward` |
+| Watchlist | `plus`, then `checkmark` |
+| Rating | `star.fill`, `star` |
+| Share | `square.and.arrow.up` |
+| More | `ellipsis` |
+| Source without its own icon | `server.rack` |
+| Offline | `icloud.slash` |
+| Settings | `gearshape` |
+
+Apple licenses SF Symbols for its own platforms only, so the web uses Lucide at a matching weight.
+
 ## Hero carousel
 
 Reference: the home screen of Apple's Games app on Mac.
@@ -95,13 +127,13 @@ The movie and show page has its own document: [Title page](title-page.md).
 
 Target iOS 26 and macOS 26 or later so the system supplies current materials.
 
-- **Mac and iPad:** no sidebar. One floating glass pill, centered at the top, holds, in order, Home, Movies, Shows, Sports, Library and Search. Search is an icon. A round profile button at the top trailing corner opens Sources, Sync and Settings.
+- **Mac and iPad:** no sidebar. One floating glass pill, centered at the top, holds, in order, Home, Movies, Shows, Library and Search. Search is an icon. A round profile button at the top trailing corner opens Sources, Sync and Settings.
 - **No bar behind the pill.** Hide the toolbar background, its separator and the system scroll-edge shading. Artwork and scrolling content pass directly beneath. Only the pill, the profile button and the window buttons float above it.
 - Keep controls readable through their own glass. If bright artwork still hurts contrast, darken that artwork locally; never add a strip across the window.
 - Pages without a hero start their content below the pill, still with no bar. In narrow windows, the pill collapses to the current section and a menu.
 - Try the system top tab bar first. If it cannot lose its background on Mac, place a custom glass pill in the toolbar, with the same keyboard and VoiceOver behavior.
-- **iPhone navigation:** a floating glass bar at the bottom with the same six: Home, Movies, Shows, Sports, Library, Search. Icon above label; the selected tab uses the accent. Content scrolls beneath it.
-- **Six tabs on iPhone:** there are five until Sports ships, which the system bar handles. With six, the system bar is expected to move extra tabs into a More list. Test it with Search in its dedicated role first. If anything lands in More, use a custom glass bar. It must keep 44 pt targets, VoiceOver tab behavior, large-text support, and return to the top when the current tab is tapped again.
+- **iPhone navigation:** a floating glass bar at the bottom with the same five: Home, Movies, Shows, Library, Search. Icon above label; the selected tab uses the accent. Content scrolls beneath it.
+- **Five tabs on iPhone** is what the system tab bar is built for, so use it as is. Do not add a sixth.
 - **Watchlist** is the first section of Library on every platform, and keeps its row on Home.
 - **iPhone header:** a large bold page title at the leading edge and a round profile button at the trailing edge, level with each other. It floats over the hero with no bar behind it and scrolls away with the page. The profile button opens Sources, Sync and Settings, as on Mac.
 - Use standard toolbars, menus, sheets, context menus and SF Symbols.
@@ -114,7 +146,7 @@ Target iOS 26 and macOS 26 or later so the system supplies current materials.
 
 The web version should look at home in a browser, not like a Mac screenshot.
 
-- Collapsible left sidebar with the same six sections in the same order: 240 px open, 64 px collapsed, and a bottom bar below 720 px.
+- Collapsible left sidebar with the same five sections in the same order: 240 px open, 64 px collapsed, and a bottom bar below 720 px.
 - Self-hosted Inter Variable, with a system fallback. No San Francisco font and no SF Symbols; their licenses do not cover this use. Use Lucide icons.
 - No traffic-light buttons, imitation toolbars or glass controls.
 

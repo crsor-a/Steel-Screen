@@ -55,20 +55,22 @@ Each milestone ends with something usable. Dates are left out on purpose. The so
 - Taste engine, Top Picks, reasons and Your Taste
 - Caption consensus
 - Emby
-- Sports schedules, followed teams and links; the tab stays hidden until this ships
 - Final accessibility and performance passes; both are also checked in every milestone
 
 **Done when** every recommendation shows a true reason and every [speed target](quality.md#speed) is met.
 
-## 6. Live sports
+## 6. Sports
 
+Set aside. Start only if it is wanted later, and decide then where it lives without adding a sixth tab.
+
+- Schedules, followed teams and links
 - Jellyfin Live TV: channels and guide from your own tuner
 - Live playback: join at the live edge, pause, rewind within the buffer, Go Live
 - Match games to guide entries by teams, league and start time; ask when unsure
 - Play on game pages when a connected channel carries the game
 - Live scores, if the chosen data plan includes them
 
-**Done when** a followed team's game opens from the Sports tab, plays live, and survives a pause and a brief network drop.
+**Done when** a followed team's game opens, plays live, and survives a pause and a brief network drop.
 
 ## Later, if wanted
 

@@ -49,7 +49,7 @@ Jellyfin details were read from its development branch. Check them against the v
 8. Which leagues, broadcaster details and limits does TheSportsDB's free tier include?
 9. Does MDBList accept TMDB IDs, return rating counts, and permit this use?
 10. Which rating and spoiler fields do TMDB reviews and Trakt comments include?
-11. Does the iPhone system tab bar show all six sections when Search has its dedicated role?
+11. How does the iPhone system tab bar lay out five sections when Search has its dedicated role?
 
 ## Links
 

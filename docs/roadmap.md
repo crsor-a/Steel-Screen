@@ -1,0 +1,70 @@
+# Roadmap
+
+Each milestone ends with something usable. Dates are left out on purpose.
+
+## 0. Foundations
+
+- Xcode project, Swift package modules, CI, design tokens
+- Database, migrations and operation log
+- Fixed bundle ID, secret handling and a license
+
+**Done when** an empty app runs on Mac and a free-signed iPhone, and data survives reinstalling over it.
+
+## 1. Catalog and tracking
+
+- TMDB client and cache
+- Home, search, browse, title and season pages
+- Watchlist, ratings, manual watched state
+- Where to watch, with attribution
+- JSON export and import
+
+**Done when** it is a good movie tracker with no playback, including offline.
+
+## 2. Jellyfin and the player
+
+- Engine trial first; confirm or replace AetherEngine
+- Jellyfin connection, library index and version choice
+- Player, tracks, progress, Continue Watching, Up Next
+- Skip buttons and Next Episode
+
+**Done when** a full season plays through with correct progress in both apps.
+
+## 3. Captions and custom sources
+
+- OpenSubtitles and local files
+- Caption Repair levels 1 and 2
+- Custom API mapping
+- TheIntroDB and manual markers
+
+**Done when** caption targets in [Testing](testing.md#caption-fixtures) pass and an invented JSON API plays without code changes.
+
+## 4. Sync and web
+
+- Server, device sign-in and operation exchange
+- Optional encrypted secret sync
+- Web catalog, tracking and Jellyfin playback
+
+**Done when** every [acceptance check](testing.md#acceptance-checks) passes across Mac, iPhone and browser.
+
+## 5. Taste and polish
+
+- Taste engine, Top Picks, reasons and Your Taste
+- Caption consensus
+- Emby
+- Accessibility and performance passes
+
+**Done when** every recommendation shows a true reason and Home appears from cache within one second.
+
+## Later, if wanted
+
+iCloud sync, Trakt import, Plex, downloads from Jellyfin, tvOS, widgets.
+
+## Main risks
+
+| Risk | Response |
+|---|---|
+| Player engine falls short | Trial in milestone 2; keep the engine replaceable |
+| Episode numbers disagree | Mapping table and manual correction from the start |
+| Seven-day signing is tiresome | Reliable export and early sync; paid membership remains an option |
+| API terms or limits change | Separate adapters, cached data, recheck before each milestone |
+| Scope | Finish each milestone before starting the next |

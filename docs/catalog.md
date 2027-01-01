@@ -1,0 +1,76 @@
+# Catalog
+
+TMDB supplies titles, artwork, cast, episodes, trending lists and candidate recommendations. The app queries it as needed; it does not mirror the database.
+
+## Client rules
+
+- Authenticate with a personal API read token, [never committed](setup.md#secrets).
+- Use `append_to_response` to load a title page in one request. Up to 20 additions are allowed.
+- Hold to 20 requests per second, coalesce identical requests, and honor `Retry-After` on 429. TMDB's published ceiling has varied, so do not design near it.
+- Read image base URLs and sizes from TMDB's configuration response. Request the nearest size to the displayed pixels.
+- Pass language and region from settings. Fall back to English when an overview is empty.
+
+## Home rows
+
+Rows are data: a type, a title, a query and limits. Order is fixed at the top and adaptive below.
+
+| Row | Built from | Hidden when |
+|---|---|---|
+| Hero | 5–7 trending or top-pick titles with good backdrops | Never |
+| Continue Watching | Latest session per movie or show | Empty |
+| Up Next | Next aired episode after a finished one | Empty |
+| Watchlist | Newest additions | Empty |
+| Top Picks | [Taste engine](recommendations.md) | Fewer than 5 ratings |
+| Because You Rated … | One title rated 4–5 | No such title |
+| Trending Today / This Week | TMDB trending | Never |
+| Top Rated | TMDB top rated with a minimum vote count | Never |
+| New on Your Services | Discover, filtered by chosen services and region | No services chosen |
+| From Your Sources | Recently added source items | No sources |
+| Coming Up | Unaired episodes of shows in progress | Empty |
+| Genre and mood | Discover using genres and keywords | Never |
+
+Rules:
+
+- A show appears once in Continue Watching, at its most recent episode.
+- Finishing an episode replaces it with the next aired one.
+- A title appears at most twice on Home outside personal rows.
+- Cached rows show at once and refresh quietly. Rows never reorder while visible.
+
+"Top viewed" means TMDB trending and popularity. TMDB has no actual viewing figures, so labels say **Trending** or **Popular**, not "Most watched".
+
+## Title page request
+
+Movies and shows load details with credits, images, videos, external IDs, keywords, recommendations, similar titles, content ratings and watch providers. Seasons load when opened.
+
+## Caching
+
+| Content | Fresh for |
+|---|---|
+| Trending | 1 hour |
+| Watch providers | 24 hours |
+| Returning show and current season | 12 hours |
+| Other details | 14 days |
+| Images | Until evicted, 1 GB limit |
+
+Stale content still shows offline. Nothing survives past 150 days without a refresh, which keeps clear of TMDB's six-month limit.
+
+## Where to watch
+
+TMDB's provider data comes from JustWatch. It lists services by region and offer type, and includes a link to a TMDB watch page. It does **not** include direct service links.
+
+Title pages show:
+
+1. Connected sources that have the title, with quality
+2. Subscriptions marked as yours
+3. Other subscriptions, free, rent and buy
+
+To open a service directly:
+
+1. Use a per-title web link from Watchmode's free tier, if a key is configured. Fetch on tap and cache for no more than 30 days.
+2. Otherwise open TMDB's watch page.
+
+Web links are ordinary `https` URLs. iOS opens the matching app if that service supports universal links; otherwise the browser opens. The app does not use undocumented URL schemes.
+
+## Attribution
+
+About shows the TMDB logo and this sentence: *This product uses the TMDB API but is not endorsed or certified by TMDB.* Every where-to-watch section credits JustWatch.

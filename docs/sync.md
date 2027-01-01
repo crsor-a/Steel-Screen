@@ -1,0 +1,56 @@
+# Sync
+
+Steel Screen works with no account. Sync copies your data between devices through a provider you choose.
+
+## Providers
+
+| Provider | Status | Notes |
+|---|---|---|
+| None | Default | One device; JSON export is the backup |
+| Steel Screen Server | First | Self-hosted; also serves the web app |
+| iCloud (CloudKit) | Deferred | Assumed to need paid Apple membership |
+| WebDAV folder | Possible later | Encrypted operation files, no live updates |
+
+Jellyfin's own watched state is separate. It syncs with its source, not as an account.
+
+If iCloud is added later, note that web sign-in sessions last 30 minutes, or two weeks with "Keep me signed in". Developers also report private data being unavailable on the web with Advanced Data Protection enabled.
+
+## Exchange
+
+1. A change and its [operation](data-model.md#operations) are written locally in one transaction.
+2. Push sends up to 200 pending operations. The server ignores IDs it already has.
+3. Pull requests everything after the last server sequence number.
+4. Merge applies them and updates derived tables.
+5. An open connection signals new data, which triggers a pull. Missing a signal is harmless.
+
+Sync at launch, on returning to the foreground, after changes (two-second delay), and every 15 minutes while active. Failures back off up to 15 minutes. iOS background execution is not guaranteed, so correctness never depends on it.
+
+## Merge rules
+
+| Data | Rule |
+|---|---|
+| Ratings, preferences, source fields | Latest clock wins, per field |
+| Watchlist | Latest add or remove wins |
+| Playback | Sessions merge by ID; latest update wins inside one |
+| Resume position | From the most recently updated session, **not** the furthest position |
+| Watched | Explicit marks and completions are ordered by clock; latest wins |
+| Play count | Number of distinct completed sessions |
+| Caption repair | Latest wins per fingerprint and subtitle |
+| Source deletion | Wins over older edits; credentials are removed too |
+
+Equal clocks fall back to device ID. Deletions keep a marker for 180 days. A device offline longer than that reloads a full snapshot, then reapplies its unsent changes.
+
+Using the most recent position matters for rewatching: starting again must not jump to the end.
+
+## Credentials
+
+- Each device keeps tokens in Keychain, available after first unlock.
+- By default, sources sync without secrets and each device signs in once.
+- Optional **secret sync** encrypts tokens before upload. The key comes from a passphrase the server never receives, derived with Argon2id. Secrets use XChaCha20-Poly1305.
+- A forgotten passphrase cannot be recovered. Reset it and sign in to sources again.
+
+Watch history is readable by the server, which the web app depends on. The server is assumed to be yours.
+
+## Account actions
+
+Sign in, list devices, revoke a device, export data, move to another provider, and delete all server data. Signing out asks whether to keep or erase the local copy.

@@ -1,0 +1,45 @@
+# Decisions
+
+Status is **accepted** unless noted. To change one, add a new entry that replaces it.
+
+## 1. TMDB IDs are canonical
+Catalog and personal data need one identity. TMDB covers both films and shows. **Cost:** some services prefer TVDB, and episode order can differ, so external IDs and mappings are stored too.
+
+## 2. Local database first
+The interface reads only local state. **Why:** speed, offline use and no dependence on a server. **Cost:** merge logic.
+
+## 3. Native Swift apps and a separate web app
+**Why:** the app must feel native, and the web should not imitate it. **Cost:** some rules are written twice and held together by shared fixtures.
+
+## 4. SQLite rather than SwiftData
+**Why:** explicit migrations, queries and transactions shared with the operation log. GRDB is the intended library.
+
+## 5. AetherEngine beside AVPlayer
+**Status:** provisional until the milestone 2 trial. **Why:** it covers iOS and macOS, handles MKV and complex subtitles, and leaves the interface to us. **Alternatives:** KSPlayer defaults to GPL, with several features in a paid edition. MPVKit describes itself as unsuitable for production. **Cost:** AetherEngine is young and requires a recent toolchain.
+
+## 6. Describe custom APIs; do not run plug-ins
+**Why:** a JSON mapping is inspectable, portable and cannot run code. **Cost:** unusual APIs need a small adapter service you write yourself.
+
+## 7. No add-on marketplaces, scrapers or embedded players
+An earlier idea included Stremio-style add-ons; it was dropped. **Why:** Steel Screen is a client for servers you control or may use, not a way to find streams. Embedded players also prevent reliable progress, captions and skipping.
+
+## 8. Self-hosted sync before iCloud
+**Why:** development uses a free Apple account, and the web app needs a server anyway. The provider interface leaves room for iCloud.
+
+## 9. Operation log rather than syncing rows
+**Why:** safe retries, offline changes and predictable merging. **Cost:** compaction and snapshots.
+
+## 10. Most recent position wins
+**Why:** choosing the furthest position breaks rewatching.
+
+## 11. Use alass-core for alignment
+**Why:** it already handles offsets, splits and different languages. **Cost:** GPL-3.0 obligations in a public repository. **Fallback:** write a simpler aligner informed by ffsubsync, which is MIT licensed.
+
+## 12. Arithmetic recommendations
+**Why:** explainable, private, works from few ratings, and avoids TMDB's restrictions on AI and machine learning.
+
+## 13. iOS 26 and macOS 26 minimum
+**Why:** one user with current devices; no compatibility layer for materials. Revisit if a device cannot update.
+
+## 14. Personal distribution
+**Why:** built and installed by its user. Nothing is designed around App Store review.

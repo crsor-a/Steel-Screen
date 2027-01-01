@@ -26,6 +26,7 @@ The app ships with no sources. It plays media you have the right to access.
 | [Data model](docs/data-model.md) | Identity, tables, operation log |
 | [Catalog](docs/catalog.md) | TMDB, home rows, caching, where to watch |
 | [Sources](docs/sources.md) | Jellyfin, Emby, custom APIs, import utility |
+| [Screens](docs/screens.md) | First launch, Movies, Shows, Search, Library, Settings |
 | [Title page](docs/title-page.md) | Movie and show page layout |
 | [Ratings](docs/ratings.md) | Your stars and notes, online scores and reviews |
 | [Sports](docs/sports.md) | Schedules, scores, followed teams |
@@ -35,6 +36,8 @@ The app ships with no sources. It plays media you have the right to access.
 | [Sync](docs/sync.md) | Accounts, merge rules, credentials |
 | [Server and web](docs/server-and-web.md) | Self-hosted server, browser client |
 | [Design](docs/design.md) | Visual language on Apple platforms and web |
+| [Brand](docs/brand.md) | Character, icon, type, motion, voice |
+| [Quality](docs/quality.md) | Speed, privacy, diagnostics, languages |
 | [Setup](docs/setup.md) | Toolchain, free-account signing, secrets |
 | [Testing](docs/testing.md) | Strategy, fixtures, acceptance checks |
 | [Roadmap](docs/roadmap.md) | Milestones and exit criteria |

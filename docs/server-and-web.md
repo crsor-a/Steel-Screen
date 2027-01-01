@@ -10,7 +10,7 @@ Built in Go using PocketBase as a library: SQLite storage, sign-in and live upda
 
 - Sign-in for a single owner; registration closes after setup
 - Store and exchange [sync operations](sync.md)
-- Hold service keys for the browser, such as the TMDB token
+- Hold service keys and make catalog, ratings, subtitle, segment and sports requests for the browser
 - Relay Jellyfin requests when the browser cannot connect directly
 - Serve the web app
 
@@ -28,8 +28,19 @@ It does not index, store, download or convert video. Jellyfin handles conversion
 | `GET` | `/v1/events` | New-data signal |
 | `GET` | `/v1/snapshot` | Full state |
 | `GET` | `/v1/catalog/*` | Allowed TMDB requests |
+| `GET` | `/v1/ratings/{mediaKey}` | Online scores |
+| `GET` | `/v1/reviews/{mediaKey}?site=&page=` | Reviews from one or all sites |
+| `GET` | `/v1/watch-links/{mediaKey}` | Service links |
+| `GET` | `/v1/segments/{mediaKey}?duration_ms=` | Skip markers |
+| `GET` | `/v1/subtitles/search` | Subtitle candidates |
+| `POST` | `/v1/subtitles/{id}/download` | One subtitle; spends quota |
+| `GET` | `/v1/sports/*` | Allowed sports requests |
+| `GET` | `/v1/tint/{imageId}` | Tiny image and colors for [mica](design.md#mica) |
+| `GET` | `/v1/services` | Which integrations are set up, with remaining use; never the keys |
 | `GET` / `POST` | `/v1/relay/{sourceId}/*` | Relay to a registered Jellyfin server |
 | `GET` | `/healthz` | Health |
+
+These routes cache with the same lifetimes as the apps, use fixed upstream hosts, and limit requests per session. An integration without a key returns "not configured", and the web app hides that feature. The Apple apps may use the same routes, so each key needs entering only once.
 
 ### Relay safety
 
@@ -47,7 +58,12 @@ One container with one data volume, configured by environment variables:
 |---|---|
 | `STEEL_PUBLIC_URL` | Address used by clients |
 | `STEEL_DATA_DIR` | Database location |
-| `STEEL_TMDB_TOKEN` | TMDB read token |
+| `STEEL_TMDB_TOKEN` | TMDB read token; required |
+| `STEEL_MDBLIST_KEY`, `STEEL_OMDB_KEY`, `STEEL_TRAKT_ID` | Ratings and reviews |
+| `STEEL_OPENSUBTITLES_KEY` | Subtitles |
+| `STEEL_THEINTRODB_KEY` | Skip markers |
+| `STEEL_WATCHMODE_KEY` | Service links |
+| `STEEL_SPORTSDB_KEY` | Sports |
 
 Keep it private on a home network or a VPN such as Tailscale, with HTTPS. Without HTTPS, browsers disable features the web app needs. Back up with SQLite's online backup, not by copying a live file.
 

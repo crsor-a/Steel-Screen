@@ -55,4 +55,4 @@ Sign to run locally. A build made and run on the same Mac has no weekly profile,
 
 ## Licensing
 
-`alass-core` is GPL-3.0. Publishing Steel Screen code that builds on it means offering that combined work under GPL-compatible terms. Since this repository is public, add a GPL-3.0 `LICENSE` before caption code lands, or make the repository private and do not distribute builds. AetherEngine is LGPL-3.0 with an app-store exception.
+`alass-core` is GPL-3.0. Publishing Steel Screen code that builds on it means offering that combined work under GPL-compatible terms. Since this repository is public, the plan is to add a GPL-3.0 `LICENSE` with the first code. The alternative is a private repository with no shared builds. AetherEngine is LGPL-3.0 with an app-store exception.

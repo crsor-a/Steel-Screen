@@ -15,14 +15,14 @@ Steel Screen puts everything you watch in one quiet, native app. It is built for
 | Screen | Contents |
 |---|---|
 | Home | Hero carousel and [rows](catalog.md#home-rows) |
-| Movies / Shows | Browse by genre, year, service and rating |
+| Movies / Shows | Hero, filters and rows for one type; see [Screens](screens.md#movies-and-shows) |
 | Sports | Schedules, scores, followed teams and where to watch; see [Sports](sports.md) |
-| Search | Titles and people, recent searches |
-| Library | Watchlist first, then in progress, watched, rated and per-source contents. Watchlist sorts by added, release, runtime or predicted match |
+| Search | Titles, people and your notes; see [Screens](screens.md#search) |
+| Library | Watchlist, Watching, Watched and Rated; see [Screens](screens.md#library) |
 | Title | Play, `+`, rating, episodes, trailers, related, cast, how to watch and details; see [Title page](title-page.md) |
 | Player | Slim glass control bar, fine scrubbing, episode panel, captions, source and quality; see [Player](player.md#interface) |
-| Sources | Add, test, favorite, rename, icon, reorder, settings |
-| Settings | Playback, captions, sync, services, appearance, data export |
+| Sources, Settings | Opened from the profile circle; see [Screens](screens.md#sources) |
+| First launch | Four short steps; see [Screens](screens.md#first-launch) |
 
 ## Key flows
 

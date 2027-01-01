@@ -6,7 +6,8 @@ Each milestone ends with something usable. Dates are left out on purpose.
 
 - Xcode project, Swift package modules, CI, design tokens
 - Database, migrations and operation log
-- Fixed bundle ID, secret handling and a license
+- Fixed bundle ID, secret handling and the GPL-3.0 license
+- App icon, logging and String Catalog
 
 **Done when** an empty app runs on Mac and a free-signed iPhone, and data survives reinstalling over it.
 
@@ -14,7 +15,7 @@ Each milestone ends with something usable. Dates are left out on purpose.
 
 - TMDB client and cache
 - Top navigation pill, iPhone tab bar and hero carousel
-- Home, search, browse, title and season pages
+- First launch, Home, Movies, Shows, Search, Library, person, title and season pages
 - Watchlist, ratings, private notes, manual watched state
 - Where to watch, with attribution
 - Online Ratings
@@ -26,7 +27,7 @@ Each milestone ends with something usable. Dates are left out on purpose.
 
 - Engine trial first; confirm or replace AetherEngine
 - Jellyfin connection, library index, background checks and version choice
-- Player, tracks, progress, Continue Watching, Up Next
+- Player, tracks, progress, Continue Watching
 - Skip buttons and Next Episode
 
 **Done when** a full season plays through with correct progress in both apps.
@@ -54,9 +55,9 @@ Each milestone ends with something usable. Dates are left out on purpose.
 - Caption consensus
 - Emby
 - Sports schedules, followed teams and links; the tab stays hidden until this ships
-- Accessibility and performance passes
+- Final accessibility and performance passes; both are also checked in every milestone
 
-**Done when** every recommendation shows a true reason and Home appears from cache within one second.
+**Done when** every recommendation shows a true reason and every [speed target](quality.md#speed) is met.
 
 ## 6. Live sports
 

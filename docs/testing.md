@@ -11,7 +11,7 @@ Most risk sits in matching, merging, timing and real media files, so testing con
 | Caption core | Rust unit tests plus the fixture set |
 | Player | Scripted fake engine, then a manual device matrix |
 | Server | API tests, including refused relay requests |
-| UI | Main flows, plus snapshots in light, dark and large text |
+| UI | Main flows, plus snapshots at standard, large and largest text sizes |
 
 ## Merge properties
 

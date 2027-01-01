@@ -132,7 +132,31 @@ For a JSON API you run or are allowed to use. You describe its responses; no cod
       "method": "POST",
       "path": "/progress/{version_id}",
       "body": { "position": "{position_ms}", "state": "{state}" }
+    },
+    "library": {
+      "method": "GET",
+      "path": "/library?page={page}"
+    },
+    "segments": {
+      "method": "GET",
+      "path": "/files/{version_id}/markers"
     }
+  },
+  "library": {
+    "items": "$.items[*]",
+    "id": "$.id",
+    "type": "$.kind",
+    "type_values": { "movie": "film", "show": "series" },
+    "tmdb_id": "$.ids.tmdb",
+    "updated_at": "$.changed",
+    "next_page": "$.next"
+  },
+  "segments": {
+    "items": "$.markers[*]",
+    "kind": "$.type",
+    "kind_values": { "intro": "opening", "credits": "ending" },
+    "start_ms": "$.start",
+    "end_ms": "$.end"
   },
   "versions": {
     "items": "$.files[*]",
@@ -157,7 +181,9 @@ For a JSON API you run or are allowed to use. You describe its responses; no cod
 }
 ```
 
-Available variables: `tmdb_id`, `imdb_id`, `tvdb_id`, `season`, `episode`, `version_id`, `position_ms`, `duration_ms`, `state`.
+Available variables: `tmdb_id`, `imdb_id`, `tvdb_id`, `season`, `episode`, `version_id`, `position_ms`, `duration_ms`, `state`, `page`.
+
+Only `movie` or `episode` and `versions` are required. The others switch on features: `library` fills New in Your Sources and Library, `segments` supplies skip buttons, and `progress` reports your position. `*_values` translate the API's words into the app's. Library reading stops when `next_page` is missing or repeats, or after 500 pages. Times are milliseconds unless the definition sets `"time_unit": "seconds"`.
 
 Paths support a small JSONPath subset: names, indexes and `[*]`. No scripts, filters or expressions. Values are URL-encoded before insertion.
 

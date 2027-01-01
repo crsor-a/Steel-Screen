@@ -12,24 +12,25 @@ TMDB supplies titles, artwork, cast, episodes, trending lists and candidate reco
 
 ## Home rows
 
-Rows are data: a type, a title, a query and limits. Order is fixed at the top and adaptive below.
+Rows are data: a type, a title, a query and limits. Home shows at most **ten rows** below the hero. Past that, people scroll without choosing.
 
-| Row | Built from | Hidden when |
-|---|---|---|
-| Hero | 5–7 trending or top-pick titles with good backdrops | Never |
-| Continue Watching | Latest session per movie or show | Empty |
-| Up Next | Next aired episode after a finished one | Empty |
-| Watchlist | Newest additions | Empty |
-| Top Picks | [Taste engine](recommendations.md) | Fewer than 5 ratings |
-| Because You Rated … | One title rated 4–5 | No such title |
-| Top 10 Shows This Week | First 10 from TMDB weekly TV trending | Never |
-| Top 10 Movies This Week | First 10 from TMDB weekly movie trending | Never |
-| Popular on … | Discover for one chosen service and region, by popularity; unnumbered | No services chosen |
-| Top Rated | TMDB top rated with a minimum vote count | Never |
-| New on Your Services | Discover, filtered by chosen services and region | No services chosen |
-| From Your Sources | Recently added source items | No sources |
-| Coming Up | Unaired episodes of shows in progress | Empty |
-| Genre and mood | Discover using genres and keywords | Never |
+| Order | Row | Built from | Hidden when |
+|---|---|---|---|
+| Fixed | Hero | 5–7 trending or top-pick titles with good backdrops | Never |
+| Fixed | Continue Watching | Latest session per title, including the next aired episode | Empty |
+| Fixed | Top 10 Shows This Week | First 10 from TMDB weekly TV trending | Never |
+| Fixed | Top 10 Movies This Week | First 10 from TMDB weekly movie trending | Never |
+| Fixed | Top Picks for You | [Taste engine](recommendations.md) | Fewer than 5 ratings |
+| Fixed | Watchlist | Newest additions | Empty |
+| Rotating | Because You Rated … | One title rated 4–5 | No such title |
+| Rotating | New on Your Services | Discover, by chosen services and region | No services chosen |
+| Rotating | Popular on … | One chosen service, by popularity; unnumbered | No services chosen |
+| Rotating | New in Your Sources | Recently added source items | No sources |
+| Rotating | Coming Up | Unaired episodes of shows in progress | Empty |
+| Rotating | Top Rated | TMDB top rated with a minimum vote count | Never |
+| Rotating | Genre and mood | Discover using genres and keywords | Never |
+
+Rotating rows fill the remaining places by taste match and change once a day.
 
 Rules:
 

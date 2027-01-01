@@ -1,6 +1,6 @@
 # Design
 
-Quiet, dark-first and led by artwork. Apple platforms use real system components. The web has its own shell with the same rhythm.
+Quiet, dark and led by artwork. Apple platforms use real system components. The web has its own shell with the same rhythm. [Brand](brand.md) covers character, icon, type, motion and voice.
 
 ## Shared language
 
@@ -9,14 +9,16 @@ Tokens live in `spec/` and generate Swift and CSS.
 | Token | Value |
 |---|---|
 | Spacing | 4, 8, 12, 16, 24, 32, 48, 64 |
-| Corner radius | 8 control, 12 card, 20 panel |
+| Corner radius | 8 small, 16 poster, 20 wide card, 28 panel; capsules for buttons. Nested corners stay concentric |
 | Poster | 2:3 |
 | Still and backdrop | 16:9 |
 | Motion | 160 ms feedback, 280 ms transition, 450 ms hero |
 | Accent | Steel blue `#7FA3C7`; used for progress and selection only |
-| Dark background | `#0B0C0E` |
-| Light background | `#F5F6F7` |
+| Background | `#0B0C0E` |
+| Card | `#1A1B1E` |
+| Text | White at 100%, 62% and 38%; use 38% only for disabled or decorative text |
 
+- Always dark, in every system appearance. Artwork looks best on it, and one appearance can be made exact.
 - One accent. Other color comes from artwork.
 - Three text levels: primary, secondary, tertiary.
 - Sentence case. Labels name the result: "Add source", "Mark as watched".
@@ -99,7 +101,7 @@ Target iOS 26 and macOS 26 or later so the system supplies current materials.
 - Pages without a hero start their content below the pill, still with no bar. In narrow windows, the pill collapses to the current section and a menu.
 - Try the system top tab bar first. If it cannot lose its background on Mac, place a custom glass pill in the toolbar, with the same keyboard and VoiceOver behavior.
 - **iPhone navigation:** a floating glass bar at the bottom with the same six: Home, Movies, Shows, Sports, Library, Search. Icon above label; the selected tab uses the accent. Content scrolls beneath it.
-- **Six tabs on iPhone:** the system bar is expected to move extra tabs into a More list. Test it with Search in its dedicated role first. If anything lands in More, use a custom glass bar. It must keep 44 pt targets, VoiceOver tab behavior, large-text support, and return to the top when the current tab is tapped again.
+- **Six tabs on iPhone:** there are five until Sports ships, which the system bar handles. With six, the system bar is expected to move extra tabs into a More list. Test it with Search in its dedicated role first. If anything lands in More, use a custom glass bar. It must keep 44 pt targets, VoiceOver tab behavior, large-text support, and return to the top when the current tab is tapped again.
 - **Watchlist** is the first section of Library on every platform, and keeps its row on Home.
 - **iPhone header:** a large bold page title at the leading edge and a round profile button at the trailing edge, level with each other. It floats over the hero with no bar behind it and scrolls away with the page. The profile button opens Sources, Sync and Settings, as on Mac.
 - Use standard toolbars, menus, sheets, context menus and SF Symbols.

@@ -49,3 +49,18 @@ Home, Movies, Shows, Sports, Library and Search, in that order everywhere. **Why
 
 ## 16. Personal distribution
 **Why:** built and installed by its user. Nothing is designed around App Store review.
+
+## 17. Always dark
+Replaces the earlier light theme. **Why:** artwork and video sit best on near-black, and one appearance can be tuned precisely. **Cost:** no light option.
+
+## 18. Ten rows at most on Home
+**Why:** a short, well-chosen page is easier to use than an endless one. Continue Watching absorbs Up Next. **Cost:** some rows rotate daily.
+
+## 19. GPL-3.0 for the repository
+**Why:** the repository is public and alignment uses GPL code. Add the license with the first code. **Alternative:** a private repository with no shared builds.
+
+## 20. Keys at the moment of need
+**Why:** only TMDB is required to start. Asking for seven keys at launch would ruin the first minute.
+
+## 21. Few settings
+**Why:** each setting is a decision handed to the user. Choose a good default first, and add a setting only when real preferences differ.

@@ -28,8 +28,9 @@ Tokens live in `spec/` and generate Swift and CSS.
 |---|---|
 | Hero | See [Hero carousel](#hero-carousel) |
 | Poster card | Artwork only; title on hover, focus or when artwork is missing |
-| Progress card | 16:9 still, thin progress line, "S2 E5 · 18 min left" |
-| Row | Title, optional reason, horizontal scrolling with edge peek |
+| Continue card | See [Home rows](#home-rows) |
+| Top 10 card | See [Home rows](#home-rows) |
+| Row | Bold heading with a chevron that opens the full list, optional reason, horizontal scrolling with the next card peeking in |
 | Watchlist button | `+` becomes a check; the same everywhere |
 | Rating | Five stars; select the current value again to clear |
 | Source chip | Icon, name, quality, favorite mark |
@@ -64,6 +65,27 @@ Reference: the home screen of the Apple TV app on iPhone.
 - An optional line above the logo gives the reason it is there, such as "New season" or "Because you rated *Heat* 5". TMDB has no awards data, so no award laurels.
 - The current page dot stretches into a small bar that fills until the slide advances. Distant dots shrink.
 - The artwork darkens toward the bottom and fades into the page. The next row's heading stays visible below it.
+
+## Home rows
+
+Reference: Continue Watching and the two Top 10 rows in the Apple TV app on iPhone. The same cards scale up on Mac and iPad.
+
+### Continue card
+
+- Wide card, about 3:2, with a 20 pt radius and a hairline edge. On iPhone, one fills about 60% of the width and the next peeks in.
+- Title art with the show's logo over it, not a random episode frame.
+- Small source or service icon at the top trailing corner.
+- The bottom of the artwork blurs and darkens under one line: play symbol, short progress capsule, "S3, E9 · 50m". The time is what remains. Movies show only the time.
+- Nothing started yet, such as the next episode: no capsule, and the line reads "Next · S3, E10".
+- Tapping the card resumes. The `•••` button offers Go to Title, Mark as Watched, Choose Source and Remove from Row.
+
+### Top 10 card
+
+- Portrait 2:3 poster with a 16 pt radius and a hairline edge. On iPhone, three fit with a fourth peeking in.
+- Large bold rank at the top leading corner, fading slightly toward its base. Darken the artwork behind it when needed.
+- Title logo and one genre centered at the bottom over a soft fade.
+- Use textless posters with TMDB logos. When either is missing, use the normal poster with its printed title, and keep only the rank.
+- VoiceOver reads "Number 2, Bad Monkey, comedy".
 
 ## Apple platforms
 

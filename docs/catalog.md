@@ -22,7 +22,9 @@ Rows are data: a type, a title, a query and limits. Order is fixed at the top an
 | Watchlist | Newest additions | Empty |
 | Top Picks | [Taste engine](recommendations.md) | Fewer than 5 ratings |
 | Because You Rated … | One title rated 4–5 | No such title |
-| Trending Today / This Week | TMDB trending | Never |
+| Top 10 Shows This Week | First 10 from TMDB weekly TV trending | Never |
+| Top 10 Movies This Week | First 10 from TMDB weekly movie trending | Never |
+| Popular on … | Discover for one chosen service and region, by popularity; unnumbered | No services chosen |
 | Top Rated | TMDB top rated with a minimum vote count | Never |
 | New on Your Services | Discover, filtered by chosen services and region | No services chosen |
 | From Your Sources | Recently added source items | No sources |
@@ -33,10 +35,10 @@ Rules:
 
 - A show appears once in Continue Watching, at its most recent episode.
 - Finishing an episode replaces it with the next aired one.
-- A title appears at most twice on Home outside personal rows.
+- A title appears at most twice on Home outside personal rows. Top 10 rows are exempt, because skipping a title would make the ranks wrong.
 - Cached rows show at once and refresh quietly. Rows never reorder while visible.
 
-"Top viewed" means TMDB trending and popularity. TMDB has no actual viewing figures, so labels say **Trending** or **Popular**, not "Most watched".
+"Top viewed" means TMDB trending and popularity. TMDB has no actual viewing figures, so labels say **Top 10 This Week**, **Trending** or **Popular**, not "Most watched". It also has no official per-service charts, so rows for a single service are never numbered.
 
 ## Title page request
 

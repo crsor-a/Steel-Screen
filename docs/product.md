@@ -19,7 +19,7 @@ Steel Screen puts everything you watch in one quiet, native app. It is built for
 | Sports | Schedules, scores, followed teams and where to watch; see [Sports](sports.md) |
 | Search | Titles and people, recent searches |
 | Library | Watchlist first, then in progress, watched, rated and per-source contents. Watchlist sorts by added, release, runtime or predicted match |
-| Title | Details, Play, `+`, rating, where to watch, episodes, cast, related |
+| Title | Play, `+`, rating, episodes, trailers, related, cast, how to watch and details; see [Title page](title-page.md) |
 | Player | Video, transport, tracks, Caption Repair, skip, next episode |
 | Sources | Add, test, favorite, rename, icon, reorder, settings |
 | Settings | Playback, captions, sync, services, appearance, data export |

@@ -87,6 +87,8 @@ Reference: Continue Watching and the two Top 10 rows in the Apple TV app on iPho
 - Use textless posters with TMDB logos. When either is missing, use the normal poster with its printed title, and keep only the rank.
 - VoiceOver reads "Number 2, Bad Monkey, comedy".
 
+The movie and show page has its own document: [Title page](title-page.md).
+
 ## Apple platforms
 
 Target iOS 26 and macOS 26 or later so the system supplies current materials.

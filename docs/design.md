@@ -54,6 +54,17 @@ Two slide types:
 
 Use the tilted panels only for collections, at most two per carousel, so they stay special. They shift slightly with the pointer on Mac; Reduced Motion keeps them still. On iPhone, show fewer panels above centered text.
 
+### iPhone hero
+
+Reference: the home screen of the Apple TV app on iPhone.
+
+- Portrait artwork fills roughly the top three quarters of the screen, behind the status bar and header.
+- Content is centered near the bottom: title logo, one metadata line (source or service icon, type, two genres, content rating), then a solid white Play button with a round glass `+` beside it.
+- Use TMDB posters without text and its title logos. If there is no textless poster, crop the backdrop; if there is no logo, set the title in bold system type.
+- An optional line above the logo gives the reason it is there, such as "New season" or "Because you rated *Heat* 5". TMDB has no awards data, so no award laurels.
+- The current page dot stretches into a small bar that fills until the slide advances. Distant dots shrink.
+- The artwork darkens toward the bottom and fades into the page. The next row's heading stays visible below it.
+
 ## Apple platforms
 
 Target iOS 26 and macOS 26 or later so the system supplies current materials.
@@ -63,7 +74,8 @@ Target iOS 26 and macOS 26 or later so the system supplies current materials.
 - Keep controls readable through their own glass. If bright artwork still hurts contrast, darken that artwork locally; never add a strip across the window.
 - Pages without a hero start their content below the pill, still with no bar. In narrow windows, the pill collapses to the current section and a menu.
 - Try the system top tab bar first. If it cannot lose its background on Mac, place a custom glass pill in the toolbar, with the same keyboard and VoiceOver behavior.
-- **iPhone:** tabs for Home, Search, Watchlist and Library. Sources and Settings open from Library.
+- **iPhone navigation:** the system floating glass tab bar at the bottom, with Home, Browse, Watchlist, Library and Search. Browse switches between Movies and Shows. Icon above label; the selected tab uses the accent. Content scrolls beneath it.
+- **iPhone header:** a large bold page title at the leading edge and a round profile button at the trailing edge, level with each other. It floats over the hero with no bar behind it and scrolls away with the page. The profile button opens Sources, Sync and Settings, as on Mac.
 - Use standard toolbars, menus, sheets, context menus and SF Symbols.
 - Let the system draw glass and only on controls and navigation, never behind long text or on posters.
 - Use system text styles so Dynamic Type works.

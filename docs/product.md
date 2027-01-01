@@ -15,7 +15,7 @@ Steel Screen puts everything you watch in one quiet, native app. It is built for
 | Screen | Contents |
 |---|---|
 | Home | Hero carousel and [rows](catalog.md#home-rows) |
-| Movies / Shows | Browse by genre, year, service and rating |
+| Movies / Shows | Browse by genre, year, service and rating; combined as Browse on iPhone |
 | Search | Titles and people, recent searches |
 | Watchlist | One list; sort by added, release, runtime or predicted match |
 | Library | In progress, watched, rated, per-source contents |

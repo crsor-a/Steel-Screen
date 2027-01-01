@@ -18,8 +18,10 @@ Reference: QuickTime Player on current macOS and iOS. Video fills the window, an
 ### Control bar
 
 ```text
-[⏮ 10] [▶] [10 ⏭]   12:04 ━━━━━●──────────── −38:51   [Episodes] [CC] [•••]
+↺  ▶  ↻    12:04 ━━━━━●──────────── −38:51    ▤  💬  •••
 ```
+
+Every button in the player is an icon with no visible label.
 
 | Position | Contents |
 |---|---|
@@ -27,6 +29,23 @@ Reference: QuickTime Player on current macOS and iOS. Video fills the window, an
 | Center | Elapsed time, scrubber, remaining time. Tap remaining to show the end time |
 | Trailing | Episodes or More Like This, captions, `•••` |
 
+| Button | SF Symbol |
+|---|---|
+| Back / forward 10 seconds | `gobackward.10` / `goforward.10` |
+| Play / pause | `play.fill` / `pause.fill` |
+| Episodes | `rectangle.stack` |
+| More Like This (movies) | `film.stack` |
+| Captions | `captions.bubble` |
+| More | `ellipsis` |
+| Close | `xmark` |
+| Picture in Picture | `pip.enter` |
+| AirPlay | `airplay.video` |
+| Volume (Mac) | `speaker.wave.2.fill` |
+
+- Confirm each symbol in the SF Symbols app before use. The web uses the closest Lucide icons.
+- Icons share one weight and optical size, with touch targets of at least 44 pt.
+- Names still exist for VoiceOver and as tooltips when the pointer rests on a button.
+- Words remain where an icon would be unclear: Skip Intro, Next Episode, time, scrubbing speed, and items inside menus, which pair an icon with text.
 - iPhone landscape and wide windows use one line. In portrait and narrow windows, the scrubber takes its own line with the buttons beneath: playback leading, the rest trailing.
 - Top corners hold separate glass buttons: Close leading; Picture in Picture and AirPlay trailing. Mac uses its normal window buttons, which hide with the controls.
 - Title and "S3, E9 · Episode name" appear in small text above the bar at the leading side.

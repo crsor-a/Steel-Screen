@@ -91,12 +91,14 @@ Reference: Continue Watching and the two Top 10 rows in the Apple TV app on iPho
 
 Target iOS 26 and macOS 26 or later so the system supplies current materials.
 
-- **Mac and iPad:** no sidebar. One floating glass pill, centered at the top, holds Home, Movies, Shows, Watchlist, Library and a search icon. A round profile button at the top trailing corner opens Sources, Sync and Settings.
+- **Mac and iPad:** no sidebar. One floating glass pill, centered at the top, holds, in order, Home, Movies, Shows, Sports, Library and Search. Search is an icon. A round profile button at the top trailing corner opens Sources, Sync and Settings.
 - **No bar behind the pill.** Hide the toolbar background, its separator and the system scroll-edge shading. Artwork and scrolling content pass directly beneath. Only the pill, the profile button and the window buttons float above it.
 - Keep controls readable through their own glass. If bright artwork still hurts contrast, darken that artwork locally; never add a strip across the window.
 - Pages without a hero start their content below the pill, still with no bar. In narrow windows, the pill collapses to the current section and a menu.
 - Try the system top tab bar first. If it cannot lose its background on Mac, place a custom glass pill in the toolbar, with the same keyboard and VoiceOver behavior.
-- **iPhone navigation:** the system floating glass tab bar at the bottom, with Home, Browse, Watchlist, Library and Search. Browse switches between Movies and Shows. Icon above label; the selected tab uses the accent. Content scrolls beneath it.
+- **iPhone navigation:** a floating glass bar at the bottom with the same six: Home, Movies, Shows, Sports, Library, Search. Icon above label; the selected tab uses the accent. Content scrolls beneath it.
+- **Six tabs on iPhone:** the system bar is expected to move extra tabs into a More list. Test it with Search in its dedicated role first. If anything lands in More, use a custom glass bar. It must keep 44 pt targets, VoiceOver tab behavior, large-text support, and return to the top when the current tab is tapped again.
+- **Watchlist** is the first section of Library on every platform, and keeps its row on Home.
 - **iPhone header:** a large bold page title at the leading edge and a round profile button at the trailing edge, level with each other. It floats over the hero with no bar behind it and scrolls away with the page. The profile button opens Sources, Sync and Settings, as on Mac.
 - Use standard toolbars, menus, sheets, context menus and SF Symbols.
 - Let the system draw glass and only on controls and navigation, never behind long text or on posters.
@@ -108,7 +110,7 @@ Target iOS 26 and macOS 26 or later so the system supplies current materials.
 
 The web version should look at home in a browser, not like a Mac screenshot.
 
-- Collapsible left sidebar: 240 px open, 64 px collapsed, and a bottom bar below 720 px.
+- Collapsible left sidebar with the same six sections in the same order: 240 px open, 64 px collapsed, and a bottom bar below 720 px.
 - Self-hosted Inter Variable, with a system fallback. No San Francisco font and no SF Symbols; their licenses do not cover this use. Use Lucide icons.
 - No traffic-light buttons, imitation toolbars or glass controls.
 

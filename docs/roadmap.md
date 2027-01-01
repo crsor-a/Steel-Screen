@@ -13,7 +13,7 @@ Each milestone ends with something usable. Dates are left out on purpose.
 ## 1. Catalog and tracking
 
 - TMDB client and cache
-- Top navigation pill and hero carousel
+- Top navigation pill, iPhone tab bar and hero carousel
 - Home, search, browse, title and season pages
 - Watchlist, ratings, manual watched state
 - Where to watch, with attribution
@@ -52,13 +52,14 @@ Each milestone ends with something usable. Dates are left out on purpose.
 - Taste engine, Top Picks, reasons and Your Taste
 - Caption consensus
 - Emby
+- Sports schedules, followed teams and links; the tab stays hidden until this ships
 - Accessibility and performance passes
 
 **Done when** every recommendation shows a true reason and Home appears from cache within one second.
 
 ## Later, if wanted
 
-iCloud sync, Trakt import, Plex, downloads from Jellyfin, tvOS, widgets.
+iCloud sync, Trakt import, Plex, Jellyfin Live TV, downloads from Jellyfin, tvOS, widgets.
 
 ## Main risks
 

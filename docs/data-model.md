@@ -43,6 +43,7 @@ Times are UTC milliseconds. Positions and durations are integer milliseconds.
 | `segment` | media_key, fingerprint, kind, start, end, origin | User-made only |
 | `taste_feature` | feature, weight, evidence | Derived |
 | `feedback` | media_key, kind (`not_interested`, `more_like_this`) | Yes |
+| `followed_sport` | provider, kind (team or league), remote_id | Yes |
 | `preference` | name, value | Yes |
 | `operation` | see below | Transport |
 

@@ -15,10 +15,10 @@ Steel Screen puts everything you watch in one quiet, native app. It is built for
 | Screen | Contents |
 |---|---|
 | Home | Hero carousel and [rows](catalog.md#home-rows) |
-| Movies / Shows | Browse by genre, year, service and rating; combined as Browse on iPhone |
+| Movies / Shows | Browse by genre, year, service and rating |
+| Sports | Schedules, scores, followed teams and where to watch; see [Sports](sports.md) |
 | Search | Titles and people, recent searches |
-| Watchlist | One list; sort by added, release, runtime or predicted match |
-| Library | In progress, watched, rated, per-source contents |
+| Library | Watchlist first, then in progress, watched, rated and per-source contents. Watchlist sorts by added, release, runtime or predicted match |
 | Title | Details, Play, `+`, rating, where to watch, episodes, cast, related |
 | Player | Video, transport, tracks, Caption Repair, skip, next episode |
 | Sources | Add, test, favorite, rename, icon, reorder, settings |
@@ -61,6 +61,7 @@ Loading (artwork placeholders, no spinners over content), empty (one sentence an
 - Torrents, debrid services, site scrapers, or extracting streams from embedded web players
 - Bypassing DRM, logins, regional limits or anti-hotlinking checks
 - Downloads for offline viewing, in the first version
-- Multiple profiles, social features, live TV
+- Multiple profiles, social features
+- Live TV and in-app live sports, in the first version
 - App Store distribution
 - tvOS, though nothing in the design should block it

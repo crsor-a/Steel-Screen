@@ -42,7 +42,10 @@ An earlier idea included Stremio-style add-ons; it was dropped. **Why:** Steel S
 **Why:** one user with current devices; no compatibility layer for materials. Revisit if a device cannot update.
 
 ## 14. Top navigation pill on Mac and iPad
-Replaces an earlier sidebar plan. **Why:** artwork gets the full window, following Apple's Games app, but without its dark strip behind the navigation. **Cost:** room for only a few sections, so sources move to the profile menu and Library. The web keeps its sidebar.
+Replaces an earlier sidebar plan. **Why:** artwork gets the full window, following Apple's Games app, but without its dark strip behind the navigation. **Cost:** room for only a few sections, so sources move to the profile menu and Watchlist into Library. The web keeps its sidebar.
 
-## 15. Personal distribution
+## 15. Six sections, including Sports
+Home, Movies, Shows, Sports, Library and Search, in that order everywhere. **Why:** the owner's choice. **Cost:** sports needs a second data provider, and iPhone may need a custom tab bar.
+
+## 16. Personal distribution
 **Why:** built and installed by its user. Nothing is designed around App Store review.

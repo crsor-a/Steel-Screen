@@ -26,6 +26,7 @@ The app ships with no sources. It plays media you have the right to access.
 | [Data model](docs/data-model.md) | Identity, tables, operation log |
 | [Catalog](docs/catalog.md) | TMDB, home rows, caching, where to watch |
 | [Sources](docs/sources.md) | Jellyfin, Emby, custom APIs, import utility |
+| [Sports](docs/sports.md) | Schedules, scores, followed teams |
 | [Player](docs/player.md) | Engines, progress, skip markers, next episode |
 | [Captions](docs/captions.md) | Subtitle providers and Caption Repair |
 | [Recommendations](docs/recommendations.md) | Ratings, taste profile, ranking |

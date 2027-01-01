@@ -27,6 +27,8 @@ Checked 1 January 2027. Recheck terms and limits before building each integratio
 | alass | GPL-3.0; handles offsets, splits and frame rates | Source |
 | ffsubsync | MIT; global offset and frame rate | Source |
 | PocketBase | SQLite, sign-in, realtime; before 1.0; official JavaScript and Dart clients, no Swift | Source |
+| TheSportsDB | Free tier about 30 requests a minute, non-commercial; live scores paid; price reports conflict | Search |
+| SwiftUI | iPhone tab bars move tabs past the limit into More | Search |
 | CloudKit JS | Session lasts 30 minutes, or two weeks if kept signed in | Search |
 | Apple free account | 7-day profiles, 3 apps per device, 10 app IDs | Search |
 
@@ -41,6 +43,8 @@ Jellyfin details were read from its development branch. Check them against the v
 5. Does Emby expose skip markers to third-party apps?
 6. Does AetherEngine handle the [media matrix](testing.md#media-matrix) reliably on real devices?
 7. How do Watchmode's free web links behave when opened on iOS?
+8. Which leagues, broadcaster details and limits does TheSportsDB's free tier include?
+9. Does the iPhone system tab bar show all six sections when Search has its dedicated role?
 
 ## Links
 

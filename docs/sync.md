@@ -30,7 +30,7 @@ Sync at launch, on returning to the foreground, after changes (two-second delay)
 | Data | Rule |
 |---|---|
 | Ratings, preferences, source fields | Latest clock wins, per field |
-| Watchlist | Latest add or remove wins |
+| Watchlist, followed teams and leagues | Latest add or remove wins |
 | Playback | Sessions merge by ID; latest update wins inside one |
 | Resume position | From the most recently updated session, **not** the furthest position |
 | Watched | Explicit marks and completions are ordered by clock; latest wins |

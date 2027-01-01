@@ -6,7 +6,7 @@ A minimal, native-feeling media app for macOS and iOS, with a companion web vers
 
 ## What it does
 
-- Apple TV-style home with a hero carousel, Continue Watching, Up Next and recommendation rows
+- Apple TV-style home with a hero carousel, Continue Watching, Top 10s and recommendation rows
 - Title pages showing where something streams, with links out to those services
 - In-app playback from Jellyfin, Emby or a JSON API you describe
 - Live progress, watched state and episode tracking

@@ -45,4 +45,5 @@ Use files you own or open films such as Blender Foundation releases.
 4. Disconnect the favorite source; Play uses another source that has the title.
 5. Finish an episode; the next becomes current everywhere.
 6. Repair captions, close, and resume; the repair is still active.
-7. Use the app with keyboard only, then with VoiceOver only.
+7. Open a title held by two sources with one offline; the working source shows specs, Play works, and the server records no playback session.
+8. Use the app with keyboard only, then with VoiceOver only.

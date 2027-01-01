@@ -24,6 +24,39 @@ Nothing is saved until the connection test passes, unless you choose Save Anyway
 
 Every source has: enabled, favorite, order, name, icon, address, second address for local use, preferred quality, maximum bitrate, progress reporting, Test and Remove. Adapters add their own.
 
+## Background checks
+
+Opening a title page checks every enabled source at once and lists what each one has.
+
+1. **Show saved results immediately**, marked with their age if over a day old.
+2. **Look up** the movie, or for a show the episode Play would open. Each source gets four seconds and reports independently.
+3. **Read the specs** from the cheapest place that has them:
+   - Jellyfin and Emby: media stream details on the library item
+   - Custom API: mapped spec fields
+   - HLS: the main playlist's resolution, codec, range, audio and subtitle entries
+   - Direct file: the container header, using small byte-range requests
+4. **Save** the result and update the page in place.
+
+| Spec | Examples |
+|---|---|
+| Video | 4K, HEVC, 24 fps |
+| Range | SDR, HDR10, HDR10+, Dolby Vision |
+| Audio | English Atmos, French 5.1, audio description |
+| Subtitles | English SDH, Spanish, forced |
+| File | MKV, 18.2 GB, 24 Mbps |
+| Playback here | Plays directly, needs conversion, unsupported |
+
+Rules:
+
+- A check never starts playback, a transcode or a progress report.
+- Header reads stop at 4 MB per file. If that is not enough, show the specs found so far.
+- At most three header reads run at once, for the top five versions. The rest wait until the full list is opened.
+- On a metered or Low Data Mode connection, skip header reads and use reported specs only.
+- Leaving the page cancels unfinished checks.
+- Specs are **verified** when read from the stream or server analysis and **reported** when an API merely claims them. A name such as "Movie.2160p.mkv" is a hint and never earns a badge.
+- Results stay fresh for 24 hours. Pull to refresh checks again. A playback failure clears that version's result.
+- Opening an episode, or changing season, checks it then. Do not check a whole series at once.
+
 ## Choosing a version
 
 Among available versions, sort by:
@@ -108,6 +141,13 @@ For a JSON API you run or are allowed to use. You describe its responses; no cod
     "label": "$.quality",
     "container": "$.container",
     "duration_ms": "$.duration_ms",
+    "size_bytes": "$.size",
+    "specs": {
+      "height": "$.video.height",
+      "video_codec": "$.video.codec",
+      "range": "$.video.hdr",
+      "audio": "$.audio[*].label"
+    },
     "subtitles": {
       "items": "$.subtitles[*]",
       "url": "$.url",

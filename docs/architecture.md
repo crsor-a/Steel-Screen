@@ -63,6 +63,7 @@ protocol MediaSource: Sendable {
 
     func test() async throws -> SourceHealth
     func find(_ item: MediaRef) async throws -> [PlayableVersion]
+    func inspect(_ version: PlayableVersion) async throws -> VersionSpecs
     func open(_ version: PlayableVersion, at position: Duration) async throws -> PlaybackAsset
     func segments(for version: PlayableVersion) async throws -> [Segment]
     func report(_ event: PlaybackEvent) async throws

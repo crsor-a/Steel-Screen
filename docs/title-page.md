@@ -30,7 +30,7 @@ Portrait artwork fills most of the screen and runs behind the status bar. Near t
 
 With no trailer, the secondary button is hidden. After scrolling past the header, the title appears between the floating buttons in small text, still without a bar.
 
-Badges for 4K, Dolby Vision, Atmos, CC, SDH and AD describe the version that Play would open. TMDB does not know them, so they appear only when a connected source has the title. Never guess.
+Badges for 4K, Dolby Vision, Atmos, CC, SDH and AD describe the version that Play would open. They come from [background checks](sources.md#background-checks) that start when the page opens, and fade in when ready. Only verified specs earn a badge. Without a source that has the title, there are no badges.
 
 ## Rows
 
@@ -62,11 +62,30 @@ Large circular portraits with the name and then the role beneath, centered. Init
 
 Wide dark cards with a large square icon and one action:
 
-1. Your sources: "Play from Home Server · 4K"
+1. Your sources, one card each, as described below
 2. Services marked as yours: "Open in Netflix"
 3. Other subscriptions, free, rent and buy, behind Show All
 
 JustWatch is credited here. Apple's card advertises a subscription; ours never does.
+
+#### Source cards
+
+Each source that has the title gets a card: icon, name, its best version's specs, and Play.
+
+```text
+[icon]  Home Server  ★                        Play
+        4K · Dolby Vision · Atmos
+        English, French · 12 subtitles · 18.2 GB
+        Plays directly
+```
+
+- While checking: a quiet shimmer on the spec line only. The card is usable as soon as the title is found.
+- Several versions: "3 versions" opens the full list, grouped by source, with complete video, audio, subtitle and file details.
+- The version Play will use has a check, with the reason: "Favorite · plays directly". Choosing another remembers it for this title.
+- Unverified specs are labeled "Reported".
+- For a show, the heading names the checked episode: "S3, E9".
+- Sources without the title collapse into one line: "Not found in 2 sources". Unreachable ones say so, with Retry.
+- Cards appear in source order and never reshuffle while visible.
 
 ### About
 
@@ -83,7 +102,7 @@ Plain list, label in primary text and value in secondary: Released, Rated, Conte
 
 ### Languages
 
-Original Audio comes from TMDB. Audio and Subtitles list what the selected source version contains, with formats in parentheses. Long lists end in MORE. Without a connected source, show Original Audio only.
+Original Audio comes from TMDB. Audio and Subtitles list what the selected version contains, updating when you choose another, with formats in parentheses. Long lists end in MORE. Without a connected source, show Original Audio only.
 
 ### Accessibility
 

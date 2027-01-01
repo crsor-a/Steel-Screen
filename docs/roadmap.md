@@ -24,7 +24,7 @@ Each milestone ends with something usable. Dates are left out on purpose.
 ## 2. Jellyfin and the player
 
 - Engine trial first; confirm or replace AetherEngine
-- Jellyfin connection, library index and version choice
+- Jellyfin connection, library index, background checks and version choice
 - Player, tracks, progress, Continue Watching, Up Next
 - Skip buttons and Next Episode
 

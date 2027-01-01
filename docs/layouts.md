@@ -15,7 +15,7 @@ What every screen looks like. Sizes are iPhone first at 393 pt wide, then the ch
 | Top clearance without a hero | Below the header | 96, below the pill |
 | Bottom clearance | 110, past the tab bar | 64 |
 
-Rendered mockups exist for Home, the title page, Movies, Search, Library, Settings, the player, Home on the web and the app icon. Where they differ from a sketch here, the mockup wins.
+[Rendered mockups](mockups/README.md) exist for Home, the title page, Movies, Search, Library, Settings, the player, Home on the web and the app icon. Where they differ from a sketch here, the mockup wins.
 
 ## Coverage
 

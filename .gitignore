@@ -1,0 +1,15 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+.build/
+node_modules/
+dist/
+target/
+.env
+.env.*
+Local.xcconfig
+*.mobileprovision
+*.p12
+*.cer
+*.ipa
+.claude/settings.local.json

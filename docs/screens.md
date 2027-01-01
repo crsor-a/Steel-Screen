@@ -1,6 +1,6 @@
 # Screens
 
-Every screen not covered by its own document. Home is in [Design](design.md#home-rows), and the others are [Title page](title-page.md), [Ratings](ratings.md), [Player](player.md#interface) and [Sports](sports.md).
+How each remaining screen behaves. [Layouts](layouts.md) shows how every screen looks. Home is in [Design](design.md#home-rows), and the others are [Title page](title-page.md), [Ratings](ratings.md), [Player](player.md#interface) and [Sports](sports.md).
 
 ## First launch
 
@@ -71,24 +71,11 @@ A plain list: icon, name, one status line ("Online · 1,204 titles") and a star 
 
 ## Settings
 
-Grouped the way system settings are, one level deep wherever possible. Settings exist only for real differences in taste; otherwise the app picks a good default.
-
-| Group | Settings | Defaults |
-|---|---|---|
-| Playback | Preferred quality, mobile data limit, autoplay next, each skip type, resume rewind | Best, 8 Mbps, on, button, 5 s |
-| Captions | Languages, style, providers, Caption Repair suggestions | System language and style, on |
-| Services | Region, subscriptions | Device region |
-| Spoilers | Hide episode details, blur reviews, hide scores | Off, on, off |
-| Sync | Server, devices, secret sync | Off |
-| Connections | API keys with status and remaining daily use | |
-| Data | Export, import, clear cache, reset taste, erase everything | |
-| About | Version, credits, licenses, diagnostics | |
-
-On Mac, this is the standard Settings window. Destructive actions confirm once and say exactly what will be lost.
+A short first page with full depth behind it. Every option and default is in [Settings](settings.md). Destructive actions confirm once and say exactly what will be lost.
 
 ## Messages
 
 - **Errors** appear where the problem is, in one sentence with one action. "Home Server isn't responding. Try again."
 - **Confirmations** are the control changing state, such as `+` becoming a check. No toast repeats it.
 - **Undo** replaces confirmation for anything reversible: a small capsule above the navigation for five seconds.
-- **Notifications** are off. Optional local reminders for a new episode may come later; nothing else ever sends one.
+- **Notifications** are off until you choose some in [Settings](settings.md#notifications).

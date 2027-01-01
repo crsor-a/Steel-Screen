@@ -21,7 +21,8 @@ Steel Screen puts everything you watch in one quiet, native app. It is built for
 | Library | Watchlist, Watching, Watched and Rated; see [Screens](screens.md#library) |
 | Title | Play, `+`, rating, episodes, trailers, related, cast, how to watch and details; see [Title page](title-page.md) |
 | Player | Slim glass control bar, fine scrubbing, episode panel, captions, source and quality; see [Player](player.md#interface) |
-| Sources, Settings | Opened from the profile circle; see [Screens](screens.md#sources) |
+| Sources | Opened from the profile circle; see [Screens](screens.md#sources) |
+| Settings | Full customization; see [Settings](settings.md) |
 | First launch | Four short steps; see [Screens](screens.md#first-launch) |
 
 ## Key flows

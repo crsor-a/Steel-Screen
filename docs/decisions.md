@@ -62,8 +62,8 @@ Replaces the earlier light theme. **Why:** artwork and video sit best on near-bl
 ## 20. Keys at the moment of need
 **Why:** only TMDB is required to start. Asking for seven keys at launch would ruin the first minute.
 
-## 21. Few settings
-**Why:** each setting is a decision handed to the user. Choose a good default first, and add a setting only when real preferences differ.
+## 21. Deep settings behind a short first page
+Replaces an earlier plan for few settings. **Why:** the owner wants the range other open-source players offer. Strong defaults, search and More Options keep it calm. **Cost:** more combinations to test, so only engine-supported options appear.
 
 ## 22. Plain Go and SQLite rather than PocketBase
 **Why:** sync, device sign-in and the gateway are all custom here, so PocketBase would mostly add an unfinished dependency to work around. **Cost:** sign-in code is ours to write and test.

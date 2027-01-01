@@ -28,6 +28,8 @@ The app ships with no sources. It plays media you have the right to access.
 | [Framework](docs/framework.md) | Source, subtitle and account engineering |
 | [Sources](docs/sources.md) | Jellyfin, Emby, custom APIs, import utility |
 | [Screens](docs/screens.md) | First launch, Movies, Shows, Search, Library, Settings |
+| [Layouts](docs/layouts.md) | How every screen looks |
+| [Settings](docs/settings.md) | Every option and default |
 | [Title page](docs/title-page.md) | Movie and show page layout |
 | [Ratings](docs/ratings.md) | Your stars and notes, online scores and reviews |
 | [Sports](docs/sports.md) | Schedules, scores, followed teams |

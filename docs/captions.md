@@ -27,7 +27,7 @@ Size, font, weight, color, background, edge and vertical position, with a live p
 
 ## Caption Repair
 
-The icon is a caption bubble with a small adjustment mark. It reflects the current track:
+Caption Repair lives in the player's captions menu. Its icon is a caption bubble with a small adjustment mark, and the captions button repeats its state. It reflects the current track:
 
 | State | Meaning |
 |---|---|

@@ -20,7 +20,7 @@ Steel Screen puts everything you watch in one quiet, native app. It is built for
 | Search | Titles and people, recent searches |
 | Library | Watchlist first, then in progress, watched, rated and per-source contents. Watchlist sorts by added, release, runtime or predicted match |
 | Title | Play, `+`, rating, episodes, trailers, related, cast, how to watch and details; see [Title page](title-page.md) |
-| Player | Video, transport, tracks, Caption Repair, skip, next episode |
+| Player | Slim glass control bar, fine scrubbing, episode panel, captions, source and quality; see [Player](player.md#interface) |
 | Sources | Add, test, favorite, rename, icon, reorder, settings |
 | Settings | Playback, captions, sync, services, appearance, data export |
 
@@ -47,7 +47,7 @@ Steel Screen puts everything you watch in one quiet, native app. It is built for
 3. Finished titles leave the watchlist. This can be turned off.
 
 ### Fix captions
-1. Open Caption Repair from the player.
+1. Open the captions button in the player, then Caption Repair.
 2. Nudge, tap to sync, or press Auto-fix.
 3. The repair is remembered for that exact video file.
 

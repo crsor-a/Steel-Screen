@@ -61,6 +61,8 @@ TypeScript, React and Vite, installable as a PWA. It follows the [web design](de
 
 ### Playback
 
+The player follows the same [layout](player.md#interface), using a solid translucent surface instead of Liquid Glass.
+
 Browsers cannot reliably play MKV, HEVC, or many audio and subtitle formats.
 
 1. Detect real support with Media Capabilities.

@@ -11,16 +11,102 @@ Both sit behind `PlaybackEngine`, so either can be replaced. AetherEngine is a g
 
 If direct playback fails, try the other engine, then ask the source for a transcode, then show an error with other versions. Keep the position throughout.
 
-## Controls
+## Interface
 
-The interface is custom and shared by both engines.
+Reference: QuickTime Player on current macOS and iOS. Video fills the window, and one slim Liquid Glass bar floats near the bottom. Nothing sits over the middle of the picture. The interface is custom and the same for both engines.
 
-- **Main:** play, ±10 seconds, timeline, volume, audio, subtitles, Caption Repair, source, speed, Picture in Picture, full screen
-- **Timeline:** segment markers, chapters, and preview images when available
-- **Mac keys:** Space, ←/→, ↑/↓, `F`, `M`, `C` captions, `S` skip, `N` next, `[` and `]` nudge captions
-- **iPhone:** tap for controls, double-tap a side to seek
+### Control bar
 
-Controls fade after three seconds, but stay while paused, focused or under VoiceOver. System Now Playing and media keys work on both platforms.
+```text
+[⏮ 10] [▶] [10 ⏭]   12:04 ━━━━━●──────────── −38:51   [Episodes] [CC] [•••]
+```
+
+| Position | Contents |
+|---|---|
+| Leading | Back 10 seconds, play/pause, forward 10 seconds; small, equal height |
+| Center | Elapsed time, scrubber, remaining time. Tap remaining to show the end time |
+| Trailing | Episodes or More Like This, captions, `•••` |
+
+- iPhone landscape and wide windows use one line. In portrait and narrow windows, the scrubber takes its own line with the buttons beneath: playback leading, the rest trailing.
+- Top corners hold separate glass buttons: Close leading; Picture in Picture and AirPlay trailing. Mac uses its normal window buttons, which hide with the controls.
+- Title and "S3, E9 · Episode name" appear in small text above the bar at the leading side.
+- Mac shows volume beside the playback buttons. iPhone uses its hardware buttons.
+- The scrubber marks segments and chapters with subtle gaps.
+- Skip Intro and the Next Episode card float above the bar's trailing end.
+
+Controls fade after three seconds. They stay while paused, scrubbing, in an open panel, under the pointer or with VoiceOver on. Tap the picture to show or hide them. Double-tap either side to move 10 seconds.
+
+### Scrubbing
+
+Dragging shows a preview image above the scrubber when one is available, with the target time. Video seeks on release.
+
+Move up, away from the scrubber, for finer control. Small text at the top of the screen shows the current speed:
+
+| Distance above the scrubber | Text | Movement |
+|---|---|---|
+| Under 60 pt | Full-speed scrubbing | 1× |
+| 60–130 pt | Half-speed scrubbing | 0.5× |
+| 130–200 pt | Quarter-speed scrubbing | 0.25× |
+| Over 200 pt | Fine scrubbing | 0.1× |
+
+- Changing speed never makes the position jump; only movement from there is scaled.
+- On short screens, distances shrink so Fine stays reachable.
+- A light haptic marks each speed change, and another marks the original position.
+- On Mac and web, hold the scrubber and move the pointer up. Arrow keys give exact steps.
+- Drag back near the start point to snap to it. On Mac, `Esc` cancels.
+- VoiceOver adjusts the scrubber in 10-second steps.
+
+### Episodes panel
+
+The episode button opens a Liquid Glass panel from the trailing side. The video keeps playing beside or beneath it.
+
+- The header is the season name with chevrons and opens the season menu. It stays in place while the list scrolls.
+- Opens at the current episode, which is marked.
+- Each row has a still, number, title, runtime, and a progress line or watched check. Hide Spoilers applies.
+- Choosing an episode saves the current position and switches in place, keeping source, quality, audio and subtitle choices.
+- On iPhone in portrait, the panel rises from the bottom instead.
+- Close with the button, by swiping it away, tapping the video or pressing `Esc`.
+
+### Movie panel
+
+For a movie, the same button shows a different icon, is named **More Like This**, and opens the same panel with:
+
+1. **Extras** from the source, then TMDB
+2. **Trailers**
+3. **More Like This**, based on this movie and your taste, with available titles first
+
+Source extras play in the player and then offer to return to the movie. YouTube items pause the movie and open outside the app. Choosing another movie opens its title page; it does not replace what is playing without confirmation.
+
+### Captions button
+
+Opens a small glass menu: Off, available tracks grouped by language, Search Online, Choose File, **Caption Repair** and Style. The button carries a small mark when a repair is active or the track looks wrong. Nudging and tap to sync run in a compact strip above the control bar, so the subtitles stay visible.
+
+### More button
+
+`•••` holds everything else, with the current value beside each item:
+
+- **Source**, with [specs](sources.md#background-checks) for each
+- **Quality:** Automatic, Original, or a bitrate limit when the source can convert
+- **Audio** track
+- **Speed:** 0.5× to 2×
+- **Picture size:** Fit or Fill
+- **Skip settings** and Mark Segment
+- **Sleep timer:** time, or end of episode
+- **Playback details:** engine, resolution, codec, bitrate and buffer
+- **Go to title page**
+
+Changing source or quality keeps the position. If the new version has a noticeably different length, show a notice, because its cut may differ.
+
+### Look
+
+- One glass level. Panels and menus do not stack glass on glass.
+- White symbols without filled circles; the accent appears only on played progress.
+- A faint shade behind the bar appears only over bright video.
+- Reduced Transparency uses solid dark surfaces. Reduced Motion fades panels instead of sliding them.
+
+### Keys
+
+Space play or pause, `←` `→` 10 seconds, `⇧←` `⇧→` one second, `↑` `↓` volume, `F` full screen, `M` mute, `C` captions, `E` episodes, `S` skip, `N` next, `[` `]` nudge captions. System Now Playing and media keys work on Mac and iPhone.
 
 ## Session
 
